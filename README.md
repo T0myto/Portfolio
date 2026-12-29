@@ -35,7 +35,7 @@ L’interface s’adapte aux mobiles comme aux grands écrans. Elle propose un t
 | `/competences` | Compétences regroupées par catégorie, avec filtre |
 | `/experiences` | Stages, missions, technologies et points clés |
 | `/projets` | Galerie des projets de formation et personnels |
-| `/projets/[slug]` | Détail d’un projet : description, fonctionnalités, défi, solution et résultat |
+| `/projets/[slug]` | Détail d’un projet : description, fonctionnalités, défi, solution et résultat, avec schémas et photos pour certains |
 | `/certification` | Certifications en cours, obtenues et en préparation, avec les justificatifs disponibles |
 | `/veille` | Actualités informatiques et failles de sécurité, mises à jour quatre fois par jour |
 | `/contact` | Liens vers mes profils GitHub et LinkedIn |
@@ -79,6 +79,7 @@ Les dates et les justificatifs sont sur la page [Certifications](https://portfol
         <li><strong>SEQUOIA</strong> (en cours) — Prototype pour des services Culture et Sport : réseaux séparés, OSPF, DMZ, ACL, Active Directory et supervision Nagios.</li>
         <li><strong>LogoNet</strong> — Infrastructure hybride Windows Server et Debian, services réseau et documentation technique.</li>
         <li><strong>Réseau interservices</strong> — Réseaux Cisco segmentés, routage, DHCP et Active Directory.</li>
+        <li><strong>CakeBio</strong> — Réseau d’entreprise segmenté en VLAN : plan d’adressage, simulation Packet Tracer et arborescence Active Directory.</li>
         <li><strong>HomeLab</strong> — Laboratoire personnel : Proxmox, Docker, Home Assistant et accès distant par Tailscale.</li>
       </ul>
     </td>
@@ -92,6 +93,8 @@ Les dates et les justificatifs sont sur la page [Certifications](https://portfol
     </td>
   </tr>
 </table>
+
+Les pages de LogoNet, du Réseau interservices et de CakeBio montrent des schémas (réseau, adressage ou arborescence) et le planning ; celle de FaciLock montre le prototype, son câblage et l’application.
 
 ## 🧰 Technologies du site
 
@@ -150,7 +153,7 @@ Le site utilise l’App Router de Next.js. Les contenus sont stockés dans des f
 ├── public/
 │   ├── favicon.svg
 │   ├── certifications/             # Justificatifs PDF, badges et logos
-│   ├── images/                     # Photos et schémas des projets
+│   ├── images/                     # Photos et schémas, un dossier par projet
 │   ├── robots.txt
 │   ├── sitemap.xml
 │   └── veille.json                 # Données de la veille, générées par le script
@@ -196,7 +199,7 @@ Les pages de projets sont générées à partir de `lib/projects.ts` pendant le 
 
 Les données du portfolio sont séparées des pages afin de faciliter leur modification :
 
-- **Ajouter ou modifier un projet** : compléter l’objet correspondant dans `lib/projects.ts`. Un projet comprend un identifiant, un slug, une catégorie (`course` ou `personal`), ses textes, technologies, fonctionnalités et son état (`completed` ou `in-progress`). Les pages de galerie et de détail sont générées à partir de cette liste ; l’adresse d’un nouveau projet est à ajouter à la main dans `public/sitemap.xml`. Dans `app/projets/page.tsx`, `first` indique si les projets en cours ou terminés passent en premier dans chaque catégorie. Le champ `planned` liste les évolutions prévues, affichées sous « Prochaines étapes ». Pour illustrer un projet, placer les fichiers dans `public/images/` et remplir le champ `images` : `place` indique où chaque image s’affiche (en-tête, description, défi, solution ou résultat).
+- **Ajouter ou modifier un projet** : compléter l’objet correspondant dans `lib/projects.ts`. Un projet comprend un identifiant, un slug, une catégorie (`course` ou `personal`), ses textes, technologies, fonctionnalités et son état (`completed` ou `in-progress`). Les pages de galerie et de détail sont générées à partir de cette liste ; l’adresse d’un nouveau projet est à ajouter à la main dans `public/sitemap.xml`. Dans `app/projets/page.tsx`, `first` indique si les projets en cours ou terminés passent en premier dans chaque catégorie. Le champ `planned` liste les évolutions prévues, affichées sous « Prochaines étapes ». Pour illustrer un projet, placer les fichiers dans un dossier à son nom dans `public/images/`, puis remplir le champ `images` avec, pour chaque image, ses dimensions, un texte alternatif (`alt`), une légende (`caption`) et son emplacement (`place` : en-tête, description, défi, solution ou résultat). Un même emplacement peut recevoir plusieurs images, sauf l’en-tête, qui n’en affiche qu’une.
 - **Ajouter une expérience** : renseigner `lib/experiences.ts` avec le poste, l’organisme, la période, les technologies et les missions.
 - **Ajouter une compétence** : ajouter une catégorie et ses éléments dans `lib/skills.ts`.
 - **Ajouter une certification** : compléter `lib/certifications.ts` et placer le certificat PDF ainsi que, si disponible, son badge dans `public/certifications/`, puis renseigner leurs chemins publics. Le champ `date` détermine l’affichage :

@@ -6,7 +6,7 @@ import Link from "next/link";
 import { MotionFade } from "@/components/MotionFade";
 import { projects } from "@/lib/projects";
 import { experiences } from "@/lib/experiences";
-import { certifications } from "@/lib/certifications";
+import { certifications, isObtained } from "@/lib/certifications";
 
 const focusAreas = [
   {
@@ -38,7 +38,7 @@ export default function Home() {
   const stats = [
     { value: experiences.length, label: "Stages en entreprise" },
     { value: projects.length, label: "Projets réalisés" },
-    { value: certifications.filter((c) => c.date !== "À venir").length, label: "Certifications" },
+    { value: certifications.filter(isObtained).length, label: "Certifications" },
   ];
 
   return (

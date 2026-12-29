@@ -13,6 +13,8 @@ export default function CertificationPage() {
     );
   const orderedCertifications = [...certifications].sort(
     (a, b) =>
+      Number(b.date === "En cours") - Number(a.date === "En cours") ||
+      Number(a.date === "À venir") - Number(b.date === "À venir") ||
       Number(b.id === "certification-voltaire") -
         Number(a.id === "certification-voltaire") ||
       Number(hasDatedDocument(b)) - Number(hasDatedDocument(a))
@@ -30,6 +32,7 @@ export default function CertificationPage() {
         <div className="grid gap-5 md:grid-cols-2">
           {orderedCertifications.map((certification, index) => {
             const upcoming = certification.date === "À venir";
+            const ongoing = certification.date === "En cours";
             // Badge prévu pour un fond sombre : variante claire en thème clair, fond sombre en thème sombre.
             const hasLightVariant = Boolean(certification.badgeLightUrl);
             const badgeAlt =
@@ -75,9 +78,9 @@ export default function CertificationPage() {
                         <Image
                           src={certification.logoUrl}
                           alt={`Logo ${certification.organization}`}
-                          width={36}
+                          width={52}
                           height={36}
-                          className="h-9 w-9 object-contain"
+                          className="h-9 w-[52px] object-contain"
                         />
                       ) : (
                         <Award size={24} className="text-blue-700" aria-hidden="true" />
@@ -90,7 +93,11 @@ export default function CertificationPage() {
                       <h2 className="mt-1 text-lg font-semibold leading-snug">{certification.name}</h2>
                       <p
                         className={`mt-2 inline-flex items-center gap-1.5 font-mono text-xs ${
-                          upcoming ? "text-amber-700 dark:text-amber-400" : "text-neutral-500"
+                          upcoming
+                            ? "text-amber-700 dark:text-amber-400"
+                            : ongoing
+                              ? "font-semibold text-emerald-700 dark:text-emerald-400"
+                              : "text-neutral-500"
                         }`}
                       >
                         <Calendar size={13} aria-hidden="true" />

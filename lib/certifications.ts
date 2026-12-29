@@ -2,6 +2,7 @@ export interface Certification {
   id: string;
   name: string;
   organization: string;
+  /** Date d’obtention, ou « En cours » / « À venir » si elle n’est pas encore obtenue. */
   date: string;
   description: string;
   documentUrl?: string;
@@ -11,6 +12,8 @@ export interface Certification {
   /** Logo de l’organisme, affiché quand il n’existe pas de badge pour la certification. */
   logoUrl?: string;
 }
+
+export const isObtained = ({ date }: Certification) => date !== "En cours" && date !== "À venir";
 
 export const certifications: Certification[] = [
   {
@@ -68,6 +71,23 @@ export const certifications: Certification[] = [
     logoUrl: "/certifications/logo-grafana.svg",
   },
   {
+    id: "certification-pix",
+    name: "Certification Pix",
+    organization: "Pix",
+    date: "11 décembre 2026",
+    description: "Certification des compétences numériques : 482 Pix sur 895, niveau Indépendant 2.",
+    documentUrl: "/certifications/certification-pix.pdf",
+    logoUrl: "/certifications/logo-pix.svg",
+  },
+  {
+    id: "certification-fortinet-nse-1",
+    name: "Certification NSE 1",
+    organization: "Fortinet",
+    date: "En cours",
+    description: "Certification Fortinet en cybersécurité, que je passe actuellement.",
+    badgeUrl: "/certifications/badge-fortinet-nse-1.svg",
+  },
+  {
     id: "certification-ccna",
     name: "Certification CCNA",
     organization: "Cisco Networking Academy",
@@ -82,5 +102,13 @@ export const certifications: Certification[] = [
     date: "À venir",
     description: "Certification Zabbix prévue pour la fin de l'année scolaire.",
     logoUrl: "/certifications/logo-zabbix.svg",
+  },
+  {
+    id: "certification-toeic",
+    name: "Certification TOEIC",
+    organization: "ETS",
+    date: "À venir",
+    description: "Certification du niveau d’anglais professionnel prévue.",
+    logoUrl: "/certifications/logo-toeic.svg",
   },
 ];

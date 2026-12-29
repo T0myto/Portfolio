@@ -3,7 +3,7 @@ import { StatusBadge } from "@/components/StatusBadge";
 import Image from "next/image";
 import Link from "next/link";
 import { projects, type ProjectImage } from "@/lib/projects";
-import { ArrowLeft, ArrowUpRight, Check, Github, ExternalLink } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, Clock, Github, ExternalLink } from "lucide-react";
 
 function Figure({ image, eager }: { image: ProjectImage; eager?: boolean }) {
   return (
@@ -146,6 +146,22 @@ export default async function ProjectDetailPage({
                   ))}
                 </ul>
               </section>
+
+              {project.planned && (
+                <section>
+                  <h2 className="text-xl font-semibold tracking-tight">Prochaines étapes</h2>
+                  <ul className="mt-5 space-y-3">
+                    {project.planned.map((step) => (
+                      <li key={step} className="flex gap-3 text-sm leading-6 text-neutral-600 dark:text-neutral-400">
+                        <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-neutral-200 text-neutral-600 dark:bg-neutral-800 dark:text-neutral-400">
+                          <Clock size={12} strokeWidth={2.5} aria-hidden="true" />
+                        </span>
+                        {step}
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
 
               <section className="grid gap-4">
                 {caseStudy.map(({ label, text, image }, index) => (

@@ -42,7 +42,7 @@ L’interface s’adapte aux mobiles comme aux grands écrans. Elle propose un t
 
 ## 📡 Veille automatique
 
-La page [Veille](https://portfolio.tom-maudet.fr/veille/) réunit l’actualité informatique et les failles de sécurité à connaître, groupées par jour. Chaque source a son bouton, et une recherche permet de retrouver un produit ou une CVE.
+La page [Veille](https://portfolio.tom-maudet.fr/veille/) réunit l’actualité informatique et les failles de sécurité à connaître, groupées par jour. Chaque source a son bouton, et une recherche permet de retrouver un produit ou une CVE. Un décompte indique le temps restant avant la prochaine mise à jour.
 
 | Onglet | Source | Contenu affiché |
 |:--|:--|:--|
@@ -125,12 +125,14 @@ Le site utilise l’App Router de Next.js. Les contenus sont stockés dans des f
 │   ├── MotionFade.tsx              # Animation d’apparition
 │   ├── SectionTitle.tsx            # En-tête de section
 │   ├── StatusBadge.tsx             # État d’un projet
+│   ├── UpdateCountdown.tsx         # Décompte avant la prochaine mise à jour de la veille
 │   ├── VeilleBoard.tsx             # Onglets, sources, recherche et liste de la veille
 │   └── Providers.tsx               # Thème et configuration des animations
 ├── lib/                            # Données affichées dans le portfolio
 │   ├── projects.ts                 # Projets et leurs détails
 │   ├── experiences.ts              # Expériences professionnelles
 │   ├── certifications.ts           # Certifications et justificatifs
+│   ├── schedule.ts                 # Horaires de mise à jour de la veille
 │   ├── skills.ts                   # Catégories de compétences
 │   └── veille.ts                   # Types et données de la veille
 ├── public/

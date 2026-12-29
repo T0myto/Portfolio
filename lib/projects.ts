@@ -198,6 +198,52 @@ export const projects: Project[] = [
     status: "completed",
   },
   {
+    id: "4",
+    slug: "home-lab",
+    category: "personal",
+    title: "HomeLab",
+    shortDesc:
+      "Serveur personnel sous Proxmox : services Docker, domotique et automatisations, avec un accès distant sécurisé par VPN.",
+    fullDesc:
+      "Laboratoire informatique à domicile, pour pratiquer l'administration système et réseau sur du matériel réel. Refait de zéro en octobre 2026, il repose sur un serveur Proxmox VE dont une VM Debian fait tourner les services sous Docker : Home Assistant pour la domotique et Node-RED pour les automatisations. L'ensemble commande les lumières et les volets, alimente un tableau de bord sur une tablette murale et reste accessible de l'extérieur par le VPN Tailscale.",
+    technologies: [
+      "Proxmox VE",
+      "Debian",
+      "Docker",
+      "Portainer",
+      "Home Assistant",
+      "Node-RED",
+      "Tailscale",
+      "ESPSomfy RTS",
+      "Tuya",
+      "ADB",
+    ],
+    features: [
+      "Virtualisation : serveur Proxmox VE (Xeon E3-1241 v3, 16 Go de RAM, disque de 1 To) hébergeant une VM Debian 13 dédiée à Docker.",
+      "Conteneurs : Home Assistant et Node-RED sous Docker, administrés avec Portainer.",
+      "Accès distant : Tailscale installé sur la VM, qui annonce le réseau local (subnet router). Testé depuis un téléphone en 4G/5G, sans aucun port ouvert sur la box.",
+      "Domotique : trois lampes Tuya et trois volets Somfy RTS commandés depuis Home Assistant, les volets grâce à un module ESP32 (ESPSomfy RTS).",
+      "Tableau de bord sur tablette murale : heure, météo, cours du jour, agenda, musique, lumières et volets réunis sur un seul écran.",
+      "Annonce vocale : les jours de cours, un flow Node-RED fait lire par un Google Home la date, la météo, les cours et l'agenda, 35 minutes avant le premier cours.",
+      "Écran de la tablette éteint la nuit et rallumé le matin par ADB, avec une alerte si la liaison est perdue.",
+      "Configuration du tableau de bord et flows Node-RED sauvegardés dans un dépôt GitHub.",
+    ],
+    planned: [
+      "AdGuard Home : DNS du réseau local, avec blocage des publicités et des traqueurs.",
+      "Sauvegardes automatiques des VM et NAS DIY de 5 × 1 To.",
+      "Switch manageable, pare-feu dédié et segmentation du réseau en VLAN.",
+      "Relevés des capteurs ESP32/SHT31 du projet de surveillance des filaments dans Home Assistant.",
+    ],
+    challenge:
+      "Faire tourner sur un seul serveur, avec un budget limité, des services fiables et joignables à distance, sans exposer le réseau de la maison sur Internet.",
+    solution:
+      "Isoler les services dans une VM Debian sous Proxmox et les exécuter en conteneurs Docker. Centraliser la domotique dans Home Assistant, confier les automatisations à Node-RED et réserver l'accès distant au VPN Tailscale.",
+    result:
+      "Un HomeLab en service : tableau de bord sur tablette, annonce vocale les jours de cours, lumières et volets pilotés depuis Home Assistant, accès distant sécurisé. Prochaines étapes : AdGuard Home et les sauvegardes des VM.",
+    github: "https://github.com/T0myto/Homelab",
+    status: "completed",
+  },
+  {
     id: "2",
     slug: "somfy-rts",
     category: "personal",
@@ -254,52 +300,6 @@ export const projects: Project[] = [
       "Associer un ESP32, des antennes, une alimentation sur batterie et un écran tactile dans un prototype électronique portable.",
     result:
       "Un prototype portable servant de support à l'expérimentation avec l'ESP32, l'électronique embarquée et les technologies radio, sans brouillage des réseaux.",
-    status: "in-progress",
-  },
-  {
-    id: "4",
-    slug: "home-lab",
-    category: "personal",
-    title: "HomeLab",
-    shortDesc:
-      "Serveur personnel sous Proxmox : services Docker, domotique et automatisations, avec un accès distant sécurisé par VPN.",
-    fullDesc:
-      "Laboratoire informatique à domicile, pour pratiquer l'administration système et réseau sur du matériel réel. Refait de zéro en octobre 2026, il repose sur un serveur Proxmox VE dont une VM Debian fait tourner les services sous Docker : Home Assistant pour la domotique et Node-RED pour les automatisations. L'ensemble commande les lumières et les volets, alimente un tableau de bord sur une tablette murale et reste accessible de l'extérieur par le VPN Tailscale.",
-    technologies: [
-      "Proxmox VE",
-      "Debian",
-      "Docker",
-      "Portainer",
-      "Home Assistant",
-      "Node-RED",
-      "Tailscale",
-      "ESPSomfy RTS",
-      "Tuya",
-      "ADB",
-    ],
-    features: [
-      "Virtualisation : serveur Proxmox VE (Xeon E3-1241 v3, 16 Go de RAM, disque de 1 To) hébergeant une VM Debian 13 dédiée à Docker.",
-      "Conteneurs : Home Assistant et Node-RED sous Docker, administrés avec Portainer.",
-      "Accès distant : Tailscale installé sur la VM, qui annonce le réseau local (subnet router). Testé depuis un téléphone en 4G/5G, sans aucun port ouvert sur la box.",
-      "Domotique : trois lampes Tuya et trois volets Somfy RTS commandés depuis Home Assistant, les volets grâce à un module ESP32 (ESPSomfy RTS).",
-      "Tableau de bord sur tablette murale : heure, météo, cours du jour, agenda, musique, lumières et volets réunis sur un seul écran.",
-      "Annonce vocale : les jours de cours, un flow Node-RED fait lire par un Google Home la date, la météo, les cours et l'agenda, 35 minutes avant le premier cours.",
-      "Écran de la tablette éteint la nuit et rallumé le matin par ADB, avec une alerte si la liaison est perdue.",
-      "Configuration du tableau de bord et flows Node-RED sauvegardés dans un dépôt GitHub.",
-    ],
-    planned: [
-      "AdGuard Home : DNS du réseau local, avec blocage des publicités et des traqueurs.",
-      "Sauvegardes automatiques des VM et NAS DIY de 5 × 1 To.",
-      "Switch manageable, pare-feu dédié et segmentation du réseau en VLAN.",
-      "Relevés des capteurs ESP32/SHT31 du projet de surveillance des filaments dans Home Assistant.",
-    ],
-    challenge:
-      "Faire tourner sur un seul serveur, avec un budget limité, des services fiables et joignables à distance, sans exposer le réseau de la maison sur Internet.",
-    solution:
-      "Isoler les services dans une VM Debian sous Proxmox et les exécuter en conteneurs Docker. Centraliser la domotique dans Home Assistant, confier les automatisations à Node-RED et réserver l'accès distant au VPN Tailscale.",
-    result:
-      "Un HomeLab en service : tableau de bord sur tablette, annonce vocale les jours de cours, lumières et volets pilotés depuis Home Assistant, accès distant sécurisé. Prochaines étapes : AdGuard Home et les sauvegardes des VM.",
-    github: "https://github.com/T0myto/Homelab",
     status: "in-progress",
   },
   {

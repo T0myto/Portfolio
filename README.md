@@ -79,7 +79,7 @@ Les dates et les justificatifs sont sur la page [Certifications](https://portfol
         <li><strong>SEQUOIA</strong> (en cours) — Prototype pour des services Culture et Sport : réseaux séparés, OSPF, DMZ, ACL, Active Directory et supervision Nagios.</li>
         <li><strong>LogoNet</strong> — Infrastructure hybride Windows Server et Debian, services réseau et documentation technique.</li>
         <li><strong>Réseau interservices</strong> — Réseaux Cisco segmentés, routage, DHCP et Active Directory.</li>
-        <li><strong>HomeLab</strong> — Laboratoire personnel en évolution : Proxmox, Docker, Home Assistant et accès distant par Tailscale.</li>
+        <li><strong>HomeLab</strong> — Laboratoire personnel : Proxmox, Docker, Home Assistant et accès distant par Tailscale.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -195,7 +195,7 @@ Les pages de projets sont générées à partir de `lib/projects.ts` pendant le 
 
 Les données du portfolio sont séparées des pages afin de faciliter leur modification :
 
-- **Ajouter ou modifier un projet** : compléter l’objet correspondant dans `lib/projects.ts`. Un projet comprend un identifiant, un slug, une catégorie (`course` ou `personal`), ses textes, technologies, fonctionnalités et son état (`completed` ou `in-progress`). Les pages de galerie et de détail sont générées à partir de cette liste ; l’adresse d’un nouveau projet est à ajouter à la main dans `public/sitemap.xml`. Le champ `planned` liste les évolutions prévues, affichées sous « Prochaines étapes ». Pour illustrer un projet, placer les fichiers dans `public/images/` et remplir le champ `images` : `place` indique où chaque image s’affiche (en-tête, description, défi, solution ou résultat).
+- **Ajouter ou modifier un projet** : compléter l’objet correspondant dans `lib/projects.ts`. Un projet comprend un identifiant, un slug, une catégorie (`course` ou `personal`), ses textes, technologies, fonctionnalités et son état (`completed` ou `in-progress`). Les pages de galerie et de détail sont générées à partir de cette liste ; l’adresse d’un nouveau projet est à ajouter à la main dans `public/sitemap.xml`. Dans `app/projets/page.tsx`, `first` indique si les projets en cours ou terminés passent en premier dans chaque catégorie. Le champ `planned` liste les évolutions prévues, affichées sous « Prochaines étapes ». Pour illustrer un projet, placer les fichiers dans `public/images/` et remplir le champ `images` : `place` indique où chaque image s’affiche (en-tête, description, défi, solution ou résultat).
 - **Ajouter une expérience** : renseigner `lib/experiences.ts` avec le poste, l’organisme, la période, les technologies et les missions.
 - **Ajouter une compétence** : ajouter une catégorie et ses éléments dans `lib/skills.ts`.
 - **Ajouter une certification** : compléter `lib/certifications.ts` et placer le certificat PDF ainsi que, si disponible, son badge dans `public/certifications/`, puis renseigner leurs chemins publics. Le champ `date` détermine l’affichage :

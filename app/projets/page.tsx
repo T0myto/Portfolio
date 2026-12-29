@@ -12,12 +12,14 @@ const projectGroups = [
     category: "course",
     title: "Projets de formation",
     description: "Des projets réalisés dans le cadre de mes formations.",
+    first: "in-progress",
   },
   {
     category: "personal",
     title: "Projets personnels",
     description:
       "Des projets personnels pour approfondir mes connaissances et mettre en pratique les notions abordées lors de mes certifications.",
+    first: "completed",
   },
 ] as const;
 
@@ -36,7 +38,7 @@ export default function ProjetsPage() {
             const groupProjects = projects
               .filter((project) => project.category === group.category)
               .sort((a, b) =>
-                a.status === b.status ? 0 : a.status === "in-progress" ? -1 : 1
+                a.status === b.status ? 0 : a.status === group.first ? -1 : 1
               );
 
             if (groupProjects.length === 0) return null;

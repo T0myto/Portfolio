@@ -388,7 +388,7 @@ export const projects: Project[] = [
     shortDesc:
       "Conception d'un réseau d'entreprise segmenté en VLAN avec simulation Packet Tracer et services Active Directory.",
     fullDesc:
-      "Projet de formation en cours visant à concevoir et déployer l'infrastructure réseau de CakeBio. Le plan prévoit trois réseaux distincts pour la Production, le Marketing et le Commercial, ainsi qu'un serveur placé dans le VLAN Commercial. Le travail comprend la planification, le schéma réseau, le plan d'adressage, la simulation de la configuration des équipements et des tests, puis la mise en place d'unités d'organisation et de répertoires avec Active Directory.",
+      "Projet de formation consacré à l'infrastructure réseau de CakeBio, conçue, simulée puis mise en place. Trois réseaux distincts séparent la Production, le Marketing et le Commercial, avec un serveur placé dans le VLAN Commercial. Le travail a couvert la planification, le schéma réseau, le plan d'adressage, la simulation de la configuration des équipements et les tests, puis la mise en place des unités d'organisation et des répertoires avec Active Directory.",
     images: [
       {
         place: "description",
@@ -437,8 +437,8 @@ export const projects: Project[] = [
       "Segmentation du réseau en VLAN Production (10), Marketing (20) et Commercial (30).",
       "Définition des sous-réseaux IPv4 et du plan d'adressage des équipements.",
       "Conception de l'interconnexion des réseaux par des routeurs et une liaison série.",
-      "Simulation prévue de la configuration des switchs, des routeurs et du service DHCP dans Packet Tracer.",
-      "Préparation de tests de communication entre les réseaux simulés.",
+      "Simulation de la configuration des switchs, des routeurs et du service DHCP dans Packet Tracer.",
+      "Tests de communication entre les réseaux.",
       "Organisation du service Active Directory avec des unités d'organisation.",
       "Création et attribution de répertoires pour les utilisateurs ou services.",
       "Planification du projet et documentation des étapes de déploiement.",
@@ -446,9 +446,9 @@ export const projects: Project[] = [
     challenge:
       "Concevoir une infrastructure cohérente pour plusieurs services de l'entreprise, avec des réseaux séparés, une communication inter-VLAN et une administration centralisée.",
     solution:
-      "Définir un plan d'adressage et une architecture segmentée en VLAN, préparer leur simulation dans Packet Tracer et organiser les comptes et répertoires à l'aide d'Active Directory.",
+      "Définir un plan d'adressage et une architecture segmentée en VLAN, les simuler dans Packet Tracer, puis organiser les comptes et répertoires à l'aide d'Active Directory.",
     result:
-      "Projet en cours, documenté par un plan réseau, un adressage IPv4, une simulation et des étapes de mise en place des services réseau et d'annuaire.",
+      "Infrastructure fonctionnelle, de la maquette Packet Tracer à la mise en place : les réseaux communiquent entre eux, le DHCP distribue les adresses et Active Directory gère les comptes et les dossiers. Le tout est documenté par un schéma réseau, un plan d'adressage et une arborescence.",
     status: "completed",
   },
   {

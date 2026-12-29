@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://t0myto.github.io/Portfolio/sitemap.xml
+Sitemap: https://portfolio.tom-maudet.fr/sitemap.xml

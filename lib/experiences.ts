@@ -55,7 +55,7 @@ export const experiences: Experience[] = [
     period: "2026 (7 semaines)",
     description: "Stage de sept semaines au service informatique : interventions réseau, déploiement de matériel et assistance aux utilisateurs.",
     technologies: [
-      "Switches Aruba, Ruckus, Alcatel et D-Link",
+      "Switchs Aruba, Ruckus, Alcatel et D-Link",
       "VLAN, PoE et brassage réseau",
       "Wi-Fi et Acrylic Wi-Fi Analyzer",
       "Téléphonie IP",
@@ -66,9 +66,9 @@ export const experiences: Experience[] = [
     ],
     highlights: [
       "Configuration, préparation et remplacement de commutateurs Alcatel, Aruba, Ruckus, D-Link et HP ProCurve, avec reprise de configurations et mises à jour de firmware.",
-      "Configuration de switches, de VLAN et de ports ; préparation des migrations pour limiter les interruptions de service.",
+      "Configuration de switchs, de VLAN et de ports ; préparation des migrations pour limiter les interruptions de service.",
       "Installation et remplacement de bornes Wi-Fi, de ponts et d'injecteurs PoE ; mesure et analyse de la couverture Wi-Fi avec Acrylic Wi-Fi Analyzer.",
-      "Diagnostic d'incidents réseau sur site : vérification des liaisons et du brassage, redémarrage de switches et mise à jour de plans de baie.",
+      "Diagnostic d'incidents réseau sur site : vérification des liaisons et du brassage, redémarrage de switchs et mise à jour de plans de baie.",
       "Configuration, enrôlement, mise à jour et changement de VLAN de téléphones IP ; installation d'équipements réseau et d'un routeur 4G.",
       "Déploiement du mode kiosque sur des tablettes et rédaction d'une procédure pour son activation et sa désactivation.",
       "Création et saisie d'un inventaire des équipements réseau dans GLPI.",

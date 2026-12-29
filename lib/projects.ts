@@ -68,7 +68,7 @@ export const projects: Project[] = [
     technologies: [
       "Cisco Packet Tracer",
       "Routeurs Cisco 2911",
-      "Switches Cisco 2960",
+      "Switchs Cisco 2960",
       "Windows Server 2019",
       "DHCP",
       "Routage",
@@ -309,14 +309,14 @@ export const projects: Project[] = [
       "Routage",
       "DHCP",
       "Active Directory",
-      "Switches",
+      "Switchs",
       "Routeurs",
     ],
     features: [
       "Segmentation du réseau en VLAN Production (10), Marketing (20) et Commercial (30).",
       "Définition des sous-réseaux IPv4 et du plan d'adressage des équipements.",
       "Conception de l'interconnexion des réseaux par des routeurs et une liaison série.",
-      "Simulation prévue de la configuration des switches, des routeurs et du service DHCP dans Packet Tracer.",
+      "Simulation prévue de la configuration des switchs, des routeurs et du service DHCP dans Packet Tracer.",
       "Préparation de tests de communication entre les réseaux simulés.",
       "Organisation du service Active Directory avec des unités d'organisation.",
       "Création et attribution de répertoires pour les utilisateurs ou services.",
@@ -329,5 +329,46 @@ export const projects: Project[] = [
     result:
       "Projet en cours, documenté par un plan réseau, un adressage IPv4, une simulation et des étapes de mise en place des services réseau et d'annuaire.",
     status: "completed",
+  },
+  {
+    id: "12",
+    slug: "infrastructure-culture-sport-sequoia",
+    category: "course",
+    title: "Infrastructure Culture et Sport — Projet SEQUOIA",
+    shortDesc:
+      "Prototype d'une infrastructure segmentée et supervisée pour les services Culture et Sport d'un comité d'agglomération.",
+    fullDesc:
+      "Projet de PPE en équipe de quatre, commencé en décembre 2026 dans le cadre du BTS SIO SISR. Le contexte est fictif : l'infrastructure des services Culture et Sport d'un comité d'agglomération est devenue obsolète. La mission consiste à mettre en place un prototype qui respecte le cahier des charges : réseaux séparés par service, accès Wi-Fi pour les animateurs sportifs, routage OSPF, DMZ, filtrage des accès, domaine Active Directory et supervision. Le projet se termine par une démonstration du prototype en avril 2027.",
+    technologies: [
+      "OSPF",
+      "VLAN",
+      "ACL",
+      "Windows Server 2019",
+      "Active Directory",
+      "Nagios",
+      "DHCP",
+      "DMZ",
+      "Wi-Fi",
+      "Serveur web",
+    ],
+    features: [
+      "Segmentation logique prévue sur un switch central : Sport (192.168.10.0/24), Culture (192.168.20.0/24) et Informatique (192.168.30.0/24).",
+      "Routage OSPF prévu entre deux routeurs : l'un relie les services, l'autre assure la liaison avec Internet, simulé par un routeur FAI.",
+      "Accès à l'intranet en Wi-Fi prévu pour les tablettes des animateurs sportifs.",
+      "Adressage dynamique prévu pour tous les postes.",
+      "Règles de filtrage à définir : pas de communication entre les postes Sport et Culture, et aucune connexion TCP ouverte depuis Internet vers le réseau interne.",
+      "Serveur web du comité à placer dans une DMZ, accessible depuis l'entreprise et depuis l'extérieur.",
+      "Serveur web externe et poste de test à relier au routeur FAI pour vérifier les ACL.",
+      "Domaine Active Directory AGGLO à organiser par service, avec des comptes individuels et un compte partagé pour chacun des services Sport et Culture.",
+      "Supervision prévue avec Nagios du serveur Windows, du switch et du routeur.",
+      "Documents à rendre : documentation technique, modes opératoires, plan de tests et schéma de l'infrastructure.",
+    ],
+    challenge:
+      "Cloisonner les services et protéger le réseau interne tout en gardant accessibles l'intranet pour les agents mobiles et le serveur web du comité pour l'extérieur.",
+    solution:
+      "Séparer les services en réseaux distincts reliés par un routage OSPF, isoler le serveur web dans une DMZ, filtrer les échanges avec des ACL, centraliser les comptes dans Active Directory et superviser les équipements avec Nagios.",
+    result:
+      "Projet en cours. Le résultat attendu est un prototype fonctionnel, présenté lors d'une démonstration et accompagné de sa documentation.",
+    status: "in-progress",
   },
 ];

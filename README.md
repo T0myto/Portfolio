@@ -15,7 +15,7 @@ Un aperçu de mon parcours, de mes compétences et des projets que je construis,
 
 **[Voir le site en ligne](https://portfolio.tom-maudet.fr)**
 
-[Explorer le site](#-explorer-le-site) · [Veille automatique](#-veille-automatique) · [Quelques projets](#-quelques-projets) · [Démarrer en local](#-démarrer-en-local)
+[Explorer le site](#-explorer-le-site) · [Veille automatique](#-veille-automatique) · [Certifications](#-certifications) · [Quelques projets](#-quelques-projets) · [Démarrer en local](#-démarrer-en-local)
 
 </div>
 
@@ -36,7 +36,7 @@ L’interface s’adapte aux mobiles comme aux grands écrans. Elle propose un t
 | `/experiences` | Stages, missions, technologies et points clés |
 | `/projets` | Galerie des projets de formation et personnels |
 | `/projets/[slug]` | Détail d’un projet : description, fonctionnalités, défi, solution et résultat |
-| `/certification` | Certifications et justificatifs disponibles |
+| `/certification` | Certifications en cours, obtenues et en préparation, avec les justificatifs disponibles |
 | `/veille` | Actualités informatiques et failles de sécurité, mises à jour quatre fois par jour |
 | `/contact` | Liens vers mes profils GitHub et LinkedIn |
 
@@ -58,6 +58,16 @@ La page [Veille](https://portfolio.tom-maudet.fr/veille/) réunit l’actualité
 3. Le site est reconstruit avec ces données, puis publié.
 
 Si une source ne répond pas, ses dernières données publiées restent affichées et la page le signale. GitHub peut lancer une collecte avec un peu de retard aux heures de forte charge.
+
+## 🎓 Certifications
+
+| Statut | Certifications et formations |
+|:--|:--|
+| En cours | Fortinet NSE 1 |
+| Obtenues | Projet Voltaire, Cisco *Network Addressing and Basic Troubleshooting*, Cisco *Introduction to Cybersecurity*, Docker, Azure, Pix, Grafana |
+| En préparation | CCNA, Zabbix, TOEIC |
+
+Les dates et les justificatifs sont sur la page [Certifications](https://portfolio.tom-maudet.fr/certification/).
 
 ## 🚀 Quelques projets
 
@@ -186,8 +196,12 @@ Les données du portfolio sont séparées des pages afin de faciliter leur modif
 - **Ajouter ou modifier un projet** : compléter l’objet correspondant dans `lib/projects.ts`. Un projet comprend un identifiant, un slug, une catégorie (`course` ou `personal`), ses textes, technologies, fonctionnalités et son état (`completed` ou `in-progress`). Les pages de galerie et de détail sont générées à partir de cette liste.
 - **Ajouter une expérience** : renseigner `lib/experiences.ts` avec le poste, l’organisme, la période, les technologies et les missions.
 - **Ajouter une compétence** : ajouter une catégorie et ses éléments dans `lib/skills.ts`.
-- **Ajouter une certification** : compléter `lib/certifications.ts` et placer le certificat PDF ainsi que, si disponible, son badge dans `public/certifications/`, puis renseigner leurs chemins publics.
+- **Ajouter une certification** : compléter `lib/certifications.ts` et placer le certificat PDF ainsi que, si disponible, son badge dans `public/certifications/`, puis renseigner leurs chemins publics. Le champ `date` détermine l’affichage :
+  - une date : la certification est obtenue et comptée sur l’accueil ;
+  - `"En cours"` : elle est placée en haut de la page ;
+  - `"À venir"` : elle est placée en bas, avec la mention « En préparation ».
 - **Régler la veille** : les médias (`newsFeeds`), les produits suivis (`infrastructureVendors`) et la note minimale (`MIN_SCORE`) se changent dans `scripts/veille.mjs`. Un nouveau média doit aussi être ajouté dans `components/VeilleBoard.tsx`, avec sa présentation et son bouton. Le fichier `public/veille.json` est généré : il ne faut pas le modifier à la main.
+- **Changer les horaires de la veille** : modifier `cron` dans `.github/workflows/deploy-pages.yml` et `lib/schedule.ts`, sinon le décompte affiché sera faux.
 - **Modifier l’interface** : les pages se trouvent dans `app/`, les éléments partagés dans `components/` et les styles globaux dans `styles/globals.css`.
 
 ## 🤝 Restons en contact

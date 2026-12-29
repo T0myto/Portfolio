@@ -56,14 +56,13 @@ export default async function ProjectDetailPage({
 
   const githubUrl =
     project.github ?? (project.slug === "facilock" ? "https://github.com/constantseg/FaciLock" : undefined);
-  const imageAt = (place: ProjectImage["place"]) => project.images?.find((image) => image.place === place);
+  const imagesAt = (place: ProjectImage["place"]) => project.images?.filter((image) => image.place === place) ?? [];
   const caseStudy = [
-    { label: "Défi", text: project.challenge, image: imageAt("challenge") },
-    { label: "Solution", text: project.solution, image: imageAt("solution") },
-    { label: "Résultat", text: project.result, image: imageAt("result") },
+    { label: "Défi", text: project.challenge, images: imagesAt("challenge") },
+    { label: "Solution", text: project.solution, images: imagesAt("solution") },
+    { label: "Résultat", text: project.result, images: imagesAt("result") },
   ];
-  const headerImage = imageAt("header");
-  const descriptionImage = imageAt("description");
+  const [headerImage] = imagesAt("header");
 
   return (
     <div className="min-h-screen pt-28 pb-24">
@@ -123,11 +122,11 @@ export default async function ProjectDetailPage({
                 <p className="mt-4 leading-7 text-neutral-600 dark:text-neutral-400">
                   {project.fullDesc}
                 </p>
-                {descriptionImage && (
-                  <div className="mt-8">
-                    <Figure image={descriptionImage} />
+                {imagesAt("description").map((image) => (
+                  <div key={image.src} className="mt-8">
+                    <Figure image={image} />
                   </div>
-                )}
+                ))}
               </section>
 
               <section>
@@ -164,17 +163,17 @@ export default async function ProjectDetailPage({
               )}
 
               <section className="grid gap-4">
-                {caseStudy.map(({ label, text, image }, index) => (
+                {caseStudy.map(({ label, text, images }, index) => (
                   <div key={label} className="card p-6">
                     <p className="font-mono text-xs font-medium uppercase tracking-wider text-blue-700 dark:text-blue-400">
                       {String(index + 1).padStart(2, "0")} · {label}
                     </p>
                     <p className="mt-3 text-sm leading-6 text-neutral-600 dark:text-neutral-400">{text}</p>
-                    {image && (
-                      <div className="mt-5">
+                    {images.map((image) => (
+                      <div key={image.src} className="mt-5">
                         <Figure image={image} />
                       </div>
-                    )}
+                    ))}
                   </div>
                 ))}
               </section>

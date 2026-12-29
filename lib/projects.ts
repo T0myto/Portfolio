@@ -363,6 +363,40 @@ export const projects: Project[] = [
       "Conception d'un réseau d'entreprise segmenté en VLAN avec simulation Packet Tracer et services Active Directory.",
     fullDesc:
       "Projet de formation en cours visant à concevoir et déployer l'infrastructure réseau de CakeBio. Le plan prévoit trois réseaux distincts pour la Production, le Marketing et le Commercial, ainsi qu'un serveur placé dans le VLAN Commercial. Le travail comprend la planification, le schéma réseau, le plan d'adressage, la simulation de la configuration des équipements et des tests, puis la mise en place d'unités d'organisation et de répertoires avec Active Directory.",
+    images: [
+      {
+        place: "description",
+        src: "/images/cakebio/reseau.svg",
+        width: 1260,
+        height: 816,
+        alt: "Schéma réseau de CakeBio : les VLAN Production et Marketing sont reliés au switch S_Prod puis au routeur R1. Le VLAN Commercial et le serveur S_CakeBio sont reliés à un second switch puis au routeur R0. Une liaison série relie les deux routeurs.",
+        caption: "Le schéma du réseau, d’après la maquette Packet Tracer",
+      },
+      {
+        place: "solution",
+        src: "/images/cakebio/adressage.svg",
+        width: 1260,
+        height: 532,
+        alt: "Plan d’adressage : Production 192.168.10.0, VLAN 10. Marketing 192.168.20.0, VLAN 20. Commercial 172.16.30.0, VLAN 30. Serveur S_CakeBio 172.16.30.1, VLAN 30. Ces réseaux ont le masque 255.255.255.0. Liaison série entre routeurs : 172.18.0.1, masque 255.255.255.252.",
+        caption: "Le plan d’adressage",
+      },
+      {
+        place: "solution",
+        src: "/images/cakebio/arborescence.svg",
+        width: 1260,
+        height: 1238,
+        alt: "Arborescence du domaine CakeBio.local : l’unité d’organisation UO_employés contient UO_Production, UO_Commercial et UO_Marketing. Chacune a un groupe de responsables, avec un dossier commun, et un groupe d’employés. Chaque utilisateur a un dossier personnel.",
+        caption: "L’arborescence Active Directory et les dossiers réseau",
+      },
+      {
+        place: "result",
+        src: "/images/cakebio/gantt.svg",
+        width: 1260,
+        height: 796,
+        alt: "Planning du 11 au 25 septembre 2026 : arborescence et maquette Packet Tracer le 11, mise en place physique, machines virtuelles, Active Directory et configuration du 18 au 25, documentation sur toute la durée.",
+        caption: "Le planning du projet, du 11 au 25 septembre 2026",
+      },
+    ],
     technologies: [
       "Cisco Packet Tracer",
       "VLAN",

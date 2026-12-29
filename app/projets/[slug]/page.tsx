@@ -1,8 +1,27 @@
 import { MotionFade } from "@/components/MotionFade";
 import { StatusBadge } from "@/components/StatusBadge";
+import Image from "next/image";
 import Link from "next/link";
-import { projects } from "@/lib/projects";
+import { projects, type ProjectImage } from "@/lib/projects";
 import { ArrowLeft, ArrowUpRight, Check, Github, ExternalLink } from "lucide-react";
+
+function Figure({ image, eager }: { image: ProjectImage; eager?: boolean }) {
+  return (
+    <figure>
+      <a href={image.src} target="_blank" rel="noopener noreferrer" className="block">
+        <Image
+          src={image.src}
+          alt={image.alt}
+          width={image.width}
+          height={image.height}
+          loading={eager ? "eager" : "lazy"}
+          className="h-auto w-full rounded-xl border border-neutral-200 dark:border-neutral-800"
+        />
+      </a>
+      <figcaption className="mt-2 text-sm text-neutral-700 dark:text-neutral-400">{image.caption}</figcaption>
+    </figure>
+  );
+}
 
 interface ProjectDetailPageProps {
   params: Promise<{
@@ -37,11 +56,14 @@ export default async function ProjectDetailPage({
 
   const githubUrl =
     project.github ?? (project.slug === "facilock" ? "https://github.com/constantseg/FaciLock" : undefined);
+  const imageAt = (place: ProjectImage["place"]) => project.images?.find((image) => image.place === place);
   const caseStudy = [
-    { label: "Défi", text: project.challenge },
-    { label: "Solution", text: project.solution },
-    { label: "Résultat", text: project.result },
+    { label: "Défi", text: project.challenge, image: imageAt("challenge") },
+    { label: "Solution", text: project.solution, image: imageAt("solution") },
+    { label: "Résultat", text: project.result, image: imageAt("result") },
   ];
+  const headerImage = imageAt("header");
+  const descriptionImage = imageAt("description");
 
   return (
     <div className="min-h-screen pt-28 pb-24">
@@ -56,29 +78,38 @@ export default async function ProjectDetailPage({
         </MotionFade>
 
         <MotionFade delay={0.05}>
-          <header className="mt-10 max-w-3xl">
-            <div className="flex flex-wrap items-center gap-3">
-              <StatusBadge status={project.status} />
-              <span className="font-mono text-xs text-neutral-500">
-                {project.category === "course" ? "Projet de formation" : "Projet personnel"}
-              </span>
+          <header
+            className={headerImage ? "mt-10 grid items-center gap-10 md:grid-cols-[1fr_280px] lg:grid-cols-[1fr_360px] lg:gap-16" : "mt-10"}
+          >
+            <div className="max-w-3xl">
+              <div className="flex flex-wrap items-center gap-3">
+                <StatusBadge status={project.status} />
+                <span className="font-mono text-xs text-neutral-500">
+                  {project.category === "course" ? "Projet de formation" : "Projet personnel"}
+                </span>
+              </div>
+              <h1 className="mt-5 text-4xl font-semibold tracking-tight sm:text-5xl">{project.title}</h1>
+              <p className="mt-5 text-lg leading-relaxed text-neutral-600 dark:text-neutral-400">
+                {project.shortDesc}
+              </p>
+              {(githubUrl || project.demo) && (
+                <div className="mt-8 flex flex-wrap gap-3">
+                  {githubUrl && (
+                    <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                      <Github size={17} /> Voir le dépôt GitHub <ArrowUpRight size={15} />
+                    </a>
+                  )}
+                  {project.demo && (
+                    <a href={project.demo} target="_blank" rel="noopener noreferrer" className="btn-secondary">
+                      <ExternalLink size={17} /> Voir la démo
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
-            <h1 className="mt-5 text-4xl font-semibold tracking-tight sm:text-5xl">{project.title}</h1>
-            <p className="mt-5 text-lg leading-relaxed text-neutral-600 dark:text-neutral-400">
-              {project.shortDesc}
-            </p>
-            {(githubUrl || project.demo) && (
-              <div className="mt-8 flex flex-wrap gap-3">
-                {githubUrl && (
-                  <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
-                    <Github size={17} /> Voir le dépôt GitHub <ArrowUpRight size={15} />
-                  </a>
-                )}
-                {project.demo && (
-                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="btn-secondary">
-                    <ExternalLink size={17} /> Voir la démo
-                  </a>
-                )}
+            {headerImage && (
+              <div className="max-w-sm">
+                <Figure image={headerImage} eager />
               </div>
             )}
           </header>
@@ -92,6 +123,11 @@ export default async function ProjectDetailPage({
                 <p className="mt-4 leading-7 text-neutral-600 dark:text-neutral-400">
                   {project.fullDesc}
                 </p>
+                {descriptionImage && (
+                  <div className="mt-8">
+                    <Figure image={descriptionImage} />
+                  </div>
+                )}
               </section>
 
               <section>
@@ -112,12 +148,17 @@ export default async function ProjectDetailPage({
               </section>
 
               <section className="grid gap-4">
-                {caseStudy.map(({ label, text }, index) => (
+                {caseStudy.map(({ label, text, image }, index) => (
                   <div key={label} className="card p-6">
                     <p className="font-mono text-xs font-medium uppercase tracking-wider text-blue-700 dark:text-blue-400">
                       {String(index + 1).padStart(2, "0")} · {label}
                     </p>
                     <p className="mt-3 text-sm leading-6 text-neutral-600 dark:text-neutral-400">{text}</p>
+                    {image && (
+                      <div className="mt-5">
+                        <Figure image={image} />
+                      </div>
+                    )}
                   </div>
                 ))}
               </section>

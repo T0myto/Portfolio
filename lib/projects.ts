@@ -1,3 +1,13 @@
+export interface ProjectImage {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+  /** Endroit de la page où l’image s’affiche. */
+  place: "header" | "description" | "challenge" | "solution" | "result";
+}
+
 export interface Project {
   id: string;
   slug: string;
@@ -5,7 +15,7 @@ export interface Project {
   title: string;
   shortDesc: string;
   fullDesc: string;
-  image?: string;
+  images?: ProjectImage[];
   technologies: string[];
   features: string[];
   challenge: string;
@@ -149,6 +159,40 @@ export const projects: Project[] = [
       "Développer le traitement en Python sur Raspberry Pi 5, préparer le câblage du prototype et réaliser une interface React pour compléter le système.",
     result:
       "Un prototype de serrure connectée qui met en pratique l'intégration d'un traitement Python, d'un Raspberry Pi 5, d'une interface web et d'éléments matériels.",
+    images: [
+      {
+        place: "header",
+        src: "/images/facilock/prototype.webp",
+        width: 1000,
+        height: 1178,
+        alt: "Boîtier du prototype FaciLock : écran allumé, Raspberry Pi, relais et câblage visibles derrière une vitre transparente.",
+        caption: "Le prototype : écran, Raspberry Pi 5, relais et câblage",
+      },
+      {
+        place: "result",
+        src: "/images/facilock/application.webp",
+        width: 1600,
+        height: 742,
+        alt: "Trois écrans de l’application mobile : déverrouillage de la porte, historique des notifications et personnes autorisées.",
+        caption: "L’application mobile",
+      },
+      {
+        place: "description",
+        src: "/images/facilock/algorithme.webp",
+        width: 1460,
+        height: 1030,
+        alt: "Schéma de l’algorithme : un code correct ou un visage reconnu ouvre la porte, sinon une notification est envoyée au propriétaire.",
+        caption: "Le fonctionnement simplifié",
+      },
+      {
+        place: "solution",
+        src: "/images/facilock/cablage.webp",
+        width: 1800,
+        height: 1013,
+        alt: "Schéma de câblage : Raspberry Pi 5 relié à l’écran, au bouton, au relais, à la ventouse électromagnétique et à la caméra ; Arduino Mega relié au digicode, à l’afficheur LCD et au module audio.",
+        caption: "Le schéma de câblage",
+      },
+    ],
     status: "completed",
   },
   {

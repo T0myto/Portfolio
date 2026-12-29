@@ -288,7 +288,7 @@ export const projects: Project[] = [
       "Configuration du tableau de bord et flows Node-RED sauvegardés dans un dépôt GitHub.",
     ],
     planned: [
-      "Pi-hole pour le filtrage DNS et Grafana pour la supervision du serveur et des services.",
+      "AdGuard Home : DNS du réseau local, avec blocage des publicités et des traqueurs.",
       "Sauvegardes automatiques des VM et NAS DIY de 5 × 1 To.",
       "Switch manageable, pare-feu dédié et segmentation du réseau en VLAN.",
       "Relevés des capteurs ESP32/SHT31 du projet de surveillance des filaments dans Home Assistant.",
@@ -298,7 +298,7 @@ export const projects: Project[] = [
     solution:
       "Isoler les services dans une VM Debian sous Proxmox et les exécuter en conteneurs Docker. Centraliser la domotique dans Home Assistant, confier les automatisations à Node-RED et réserver l'accès distant au VPN Tailscale.",
     result:
-      "Un HomeLab en service : tableau de bord sur tablette, annonce vocale les jours de cours, lumières et volets pilotés depuis Home Assistant, accès distant sécurisé. Prochaines étapes : Pi-hole, Grafana et les sauvegardes des VM.",
+      "Un HomeLab en service : tableau de bord sur tablette, annonce vocale les jours de cours, lumières et volets pilotés depuis Home Assistant, accès distant sécurisé. Prochaines étapes : AdGuard Home et les sauvegardes des VM.",
     github: "https://github.com/T0myto/Homelab",
     status: "in-progress",
   },

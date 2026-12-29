@@ -38,6 +38,24 @@ export const projects: Project[] = [
       "Conception d'une infrastructure hybride avec annuaire centralisé, services réseau, serveur web et stratégie de sauvegarde.",
     fullDesc:
       "Projet de PPE réalisé en équipe dans le cadre de la formation. Pour répondre aux besoins de l'entreprise fictive LogoNet, le projet prévoit une infrastructure composée d'un contrôleur de domaine Windows Server 2022, de serveurs Debian dédiés aux services réseau et web, ainsi que d'un poste client Windows 10 pour les tests. La documentation couvre l'analyse des besoins, la planification, les procédures de configuration et les vérifications.",
+    images: [
+      {
+        place: "description",
+        src: "/images/logonet/arborescence.svg",
+        width: 1200,
+        height: 1144,
+        alt: "Arborescence du domaine LogoNet.local : l’unité d’organisation entreprise contient les unités méthodes, Production, Secrétaires et Division. Chacune a son groupe avec un dossier commun, et chaque utilisateur a un dossier personnel.",
+        caption: "L’arborescence Active Directory et les dossiers réseau de chaque service",
+      },
+      {
+        place: "result",
+        src: "/images/logonet/gantt.svg",
+        width: 1200,
+        height: 1176,
+        alt: "Diagramme de Gantt du 15 janvier au 30 avril 2026 : DNS de mi-janvier à mi-mars, serveur web en février, DHCP en mars, RAID 5 en mars, stratégies de groupe, modes opératoires et tests en avril, sauvegarde sur toute la durée.",
+        caption: "Le planning du projet, du 15 janvier au 30 avril 2026",
+      },
+    ],
     technologies: [
       "Windows Server 2022",
       "Active Directory",

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1144" viewBox="0 0 600 572" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"><title>Arborescence Active Directory de LogoNet.local</title>
+<rect width="600" height="572" fill="#fff"/>
+<text x="24" y="30" font-size="12" fill="#646970" font-weight="600">Annuaire Active Directory</text>
+<text x="360" y="30" font-size="12" fill="#646970" font-weight="600">Dossier réseau</text>
+<path d="M24 40H576" stroke="#e4dfd4"/>
+<text x="24" y="66" font-size="16" fill="#34373c" font-weight="700">LogoNet.local</text>
+<path d="M30 74V89H44" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="48" y="81" width="34" height="18" rx="5" fill="#f1e8c9"/><text x="65" y="94" font-size="10.5" fill="#876700" font-weight="700" text-anchor="middle">UO</text>
+<text x="90" y="94" font-size="14" fill="#34373c" font-weight="600">entreprise</text>
+<path d="M62 102V121H76" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="80" y="113" width="34" height="18" rx="5" fill="#f1e8c9"/><text x="97" y="126" font-size="10.5" fill="#876700" font-weight="700" text-anchor="middle">UO</text>
+<text x="122" y="126" font-size="14" fill="#34373c" font-weight="600">méthodes</text>
+<path d="M94 134V153H108" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="112" y="145" width="34" height="18" rx="5" fill="#dceafa"/><text x="129" y="158" font-size="10.5" fill="#2c6aad" font-weight="700" text-anchor="middle">GR</text>
+<text x="154" y="158" font-size="14" fill="#34373c">GR_methodes</text>
+<path d="M314 153H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 145h7l2 3h9v13h-18z" fill="#2c6aad" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="158" font-size="14" fill="#34373c">commun_methodes</text><text x="576" y="158" font-size="12" fill="#646970" text-anchor="end">commun</text>
+<path d="M126 166V185H140" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<circle cx="152" cy="181" r="3.4" fill="#646970"/><path d="M145.500 192a6.500 6 0 0 1 13 0z" fill="#646970"/>
+<text x="168" y="190" font-size="14" fill="#34373c">Guegan Simon</text>
+<path d="M314 185H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 177h7l2 3h9v13h-18z" fill="#dceafa" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="190" font-size="14" fill="#34373c">guegans</text><text x="576" y="190" font-size="12" fill="#646970" text-anchor="end">personnel</text>
+<path d="M126 185V217H140" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<circle cx="152" cy="213" r="3.4" fill="#646970"/><path d="M145.500 224a6.500 6 0 0 1 13 0z" fill="#646970"/>
+<text x="168" y="222" font-size="14" fill="#34373c">Krisch Arthur</text>
+<path d="M314 217H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 209h7l2 3h9v13h-18z" fill="#dceafa" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="222" font-size="14" fill="#34373c">krischa</text><text x="576" y="222" font-size="12" fill="#646970" text-anchor="end">personnel</text>
+<path d="M62 121V249H76" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="80" y="241" width="34" height="18" rx="5" fill="#f1e8c9"/><text x="97" y="254" font-size="10.5" fill="#876700" font-weight="700" text-anchor="middle">UO</text>
+<text x="122" y="254" font-size="14" fill="#34373c" font-weight="600">Production</text>
+<path d="M94 262V281H108" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="112" y="273" width="34" height="18" rx="5" fill="#dceafa"/><text x="129" y="286" font-size="10.5" fill="#2c6aad" font-weight="700" text-anchor="middle">GR</text>
+<text x="154" y="286" font-size="14" fill="#34373c">GR_Production</text>
+<path d="M314 281H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 273h7l2 3h9v13h-18z" fill="#2c6aad" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="286" font-size="14" fill="#34373c">commun_production</text><text x="576" y="286" font-size="12" fill="#646970" text-anchor="end">commun</text>
+<path d="M126 294V313H140" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<circle cx="152" cy="309" r="3.4" fill="#646970"/><path d="M145.500 320a6.500 6 0 0 1 13 0z" fill="#646970"/>
+<text x="168" y="318" font-size="14" fill="#34373c">Castalan Nadège</text>
+<path d="M314 313H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 305h7l2 3h9v13h-18z" fill="#dceafa" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="318" font-size="14" fill="#34373c">castalann</text><text x="576" y="318" font-size="12" fill="#646970" text-anchor="end">personnel</text>
+<path d="M62 249V345H76" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="80" y="337" width="34" height="18" rx="5" fill="#f1e8c9"/><text x="97" y="350" font-size="10.5" fill="#876700" font-weight="700" text-anchor="middle">UO</text>
+<text x="122" y="350" font-size="14" fill="#34373c" font-weight="600">Secrétaires</text>
+<path d="M94 358V377H108" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="112" y="369" width="34" height="18" rx="5" fill="#dceafa"/><text x="129" y="382" font-size="10.5" fill="#2c6aad" font-weight="700" text-anchor="middle">GR</text>
+<text x="154" y="382" font-size="14" fill="#34373c">GR_Secrétaires</text>
+<path d="M314 377H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 369h7l2 3h9v13h-18z" fill="#2c6aad" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="382" font-size="14" fill="#34373c">commun_secretaires</text><text x="576" y="382" font-size="12" fill="#646970" text-anchor="end">commun</text>
+<path d="M126 390V409H140" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<circle cx="152" cy="405" r="3.4" fill="#646970"/><path d="M145.500 416a6.500 6 0 0 1 13 0z" fill="#646970"/>
+<text x="168" y="414" font-size="14" fill="#34373c">Fenon Dorianne</text>
+<path d="M314 409H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 401h7l2 3h9v13h-18z" fill="#dceafa" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="414" font-size="14" fill="#34373c">fenond</text><text x="576" y="414" font-size="12" fill="#646970" text-anchor="end">personnel</text>
+<path d="M62 345V441H76" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="80" y="433" width="34" height="18" rx="5" fill="#f1e8c9"/><text x="97" y="446" font-size="10.5" fill="#876700" font-weight="700" text-anchor="middle">UO</text>
+<text x="122" y="446" font-size="14" fill="#34373c" font-weight="600">Division</text>
+<path d="M94 454V473H108" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<rect x="112" y="465" width="34" height="18" rx="5" fill="#dceafa"/><text x="129" y="478" font-size="10.5" fill="#2c6aad" font-weight="700" text-anchor="middle">GR</text>
+<text x="154" y="478" font-size="14" fill="#34373c">GR_Division</text>
+<path d="M314 473H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 465h7l2 3h9v13h-18z" fill="#2c6aad" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="478" font-size="14" fill="#34373c">commun_division</text><text x="576" y="478" font-size="12" fill="#646970" text-anchor="end">commun</text>
+<path d="M126 486V505H140" fill="none" stroke="#cec7b9" stroke-width="1.5"/>
+<circle cx="152" cy="501" r="3.4" fill="#646970"/><path d="M145.500 512a6.500 6 0 0 1 13 0z" fill="#646970"/>
+<text x="168" y="510" font-size="14" fill="#34373c">Cabeeran Kristiane</text>
+<path d="M314 505H350m-5 -4l5 4l-5 4" fill="none" stroke="#cec7b9" stroke-width="1.5"/><path d="M360 497h7l2 3h9v13h-18z" fill="#dceafa" stroke="#2c6aad" stroke-width="1.2" stroke-linejoin="round"/><text x="387" y="510" font-size="14" fill="#34373c">cabeerank</text><text x="576" y="510" font-size="12" fill="#646970" text-anchor="end">personnel</text>
+<path d="M24 530H576" stroke="#e4dfd4"/>
+<rect x="24" y="541" width="34" height="18" rx="5" fill="#f1e8c9"/><text x="41" y="554" font-size="10.5" fill="#876700" font-weight="700" text-anchor="middle">UO</text>
+<text x="66" y="554" font-size="12" fill="#646970">unité d’organisation</text>
+<rect x="206" y="541" width="34" height="18" rx="5" fill="#dceafa"/><text x="223" y="554" font-size="10.5" fill="#2c6aad" font-weight="700" text-anchor="middle">GR</text>
+<text x="248" y="554" font-size="12" fill="#646970">groupe d’utilisateurs</text>
+</svg>

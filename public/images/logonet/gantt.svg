@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1176" viewBox="0 0 600 588" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"><title>Planning du projet LogoNet, janvier à avril 2026</title>
+<rect width="600" height="588" fill="#fff"/>
+<text x="244.85714285714286" y="32" font-size="12" fill="#646970" font-weight="600" text-anchor="middle">Janvier</text>
+<text x="323.71428571428567" y="32" font-size="12" fill="#646970" font-weight="600" text-anchor="middle">Février</text>
+<text x="420.6428571428571" y="32" font-size="12" fill="#646970" font-weight="600" text-anchor="middle">Mars</text>
+<text x="520.8571428571429" y="32" font-size="12" fill="#646970" font-weight="600" text-anchor="middle">Avril</text>
+<text x="20" y="32" font-size="12" fill="#646970" font-weight="600">2026</text>
+<rect x="12" y="48" width="576" height="24" rx="4" fill="#faf9f6"/>
+<rect x="12" y="124" width="576" height="24" rx="4" fill="#faf9f6"/>
+<rect x="12" y="248" width="576" height="24" rx="4" fill="#faf9f6"/>
+<rect x="12" y="300" width="576" height="24" rx="4" fill="#faf9f6"/>
+<rect x="12" y="376" width="576" height="24" rx="4" fill="#faf9f6"/>
+<rect x="12" y="428" width="576" height="24" rx="4" fill="#faf9f6"/>
+<path d="M277.7 22V576" stroke="#e4dfd4"/>
+<path d="M369.7 22V576" stroke="#e4dfd4"/>
+<path d="M471.6 22V576" stroke="#e4dfd4"/>
+<path d="M570.1 22V576" stroke="#e4dfd4"/>
+<text x="20" y="64.5" font-size="12.5" fill="#34373c" font-weight="700">Planification et gestion</text>
+<text x="30" y="88.5" font-size="12.5" fill="#34373c">Gantt prévisionnel</text>
+<rect x="221.9" y="78" width="7.0" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="112.5" font-size="12.5" fill="#34373c">Gantt réel</text>
+<rect x="221.9" y="102" width="348.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="20" y="140.5" font-size="12.5" fill="#34373c" font-weight="700">Infrastructure et systèmes</text>
+<text x="30" y="164.5" font-size="12.5" fill="#34373c">Arborescence Windows</text>
+<rect x="221.9" y="154" width="7.0" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="188.5" font-size="12.5" fill="#34373c">Configuration des clients</text>
+<rect x="221.9" y="178" width="7.0" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="212.5" font-size="12.5" fill="#34373c">Configuration DNS</text>
+<rect x="221.9" y="202" width="187.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="236.5" font-size="12.5" fill="#34373c">Configuration DHCP</text>
+<rect x="382.9" y="226" width="49.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="20" y="264.5" font-size="12.5" fill="#34373c" font-weight="700">Services web et applicatifs</text>
+<text x="30" y="288.5" font-size="12.5" fill="#34373c">Serveur web</text>
+<rect x="290.9" y="278" width="95.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="20" y="316.5" font-size="12.5" fill="#34373c" font-weight="700">Sécurité et disponibilité</text>
+<text x="30" y="340.5" font-size="12.5" fill="#34373c">Sauvegarde</text>
+<rect x="221.9" y="330" width="348.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="364.5" font-size="12.5" fill="#34373c">RAID 5</text>
+<rect x="405.9" y="354" width="72.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="20" y="392.5" font-size="12.5" fill="#34373c" font-weight="700">Administration et stratégies</text>
+<text x="30" y="416.5" font-size="12.5" fill="#34373c">Stratégies de groupe (GPO)</text>
+<rect x="474.9" y="406" width="95.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="20" y="444.5" font-size="12.5" fill="#34373c" font-weight="700">Documentation</text>
+<text x="30" y="468.5" font-size="12.5" fill="#34373c">Analyse des besoins</text>
+<rect x="405.9" y="458" width="7.0" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="492.5" font-size="12.5" fill="#34373c">Diagramme de Gantt</text>
+<rect x="221.9" y="482" width="348.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="516.5" font-size="12.5" fill="#34373c">Arborescence</text>
+<rect x="221.9" y="506" width="7.0" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="540.5" font-size="12.5" fill="#34373c">Modes opératoires</text>
+<rect x="497.9" y="530" width="72.3" height="12" rx="3.5" fill="#2c6aad"/>
+<text x="30" y="564.5" font-size="12.5" fill="#34373c">Tests</text>
+<rect x="497.9" y="554" width="72.3" height="12" rx="3.5" fill="#2c6aad"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="568" viewBox="0 0 630 284" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"><title>Planning du projet, du 20 novembre au 18 décembre</title>
+<rect width="630" height="284" fill="#fff"/>
+<text x="20" y="32" font-size="12.5" fill="#646970" font-weight="700">Séance</text>
+<path d="M220.0 16V272" stroke="#e4dfd4"/>
+<text x="259.8" y="32" font-size="12.5" fill="#646970" font-weight="600" text-anchor="middle">20 nov.</text>
+<path d="M299.6 16V272" stroke="#e4dfd4"/>
+<text x="339.4" y="32" font-size="12.5" fill="#646970" font-weight="600" text-anchor="middle">27 nov.</text>
+<path d="M379.2 16V272" stroke="#e4dfd4"/>
+<text x="419.0" y="32" font-size="12.5" fill="#646970" font-weight="600" text-anchor="middle">4 déc.</text>
+<path d="M458.8 16V272" stroke="#e4dfd4"/>
+<text x="498.6" y="32" font-size="12.5" fill="#646970" font-weight="600" text-anchor="middle">11 déc.</text>
+<path d="M538.4 16V272" stroke="#e4dfd4"/>
+<text x="578.2" y="32" font-size="12.5" fill="#646970" font-weight="600" text-anchor="middle">18 déc.</text>
+<path d="M12 48H618" stroke="#e4dfd4"/>
+<text x="20" y="69" font-size="13.5" fill="#34373c" font-weight="600">Document technique</text>
+<rect x="225.0" y="57" width="388.0" height="14" rx="4.500" fill="#2c6aad"/>
+<path d="M12 80H618" stroke="#e4dfd4"/>
+<text x="20" y="101" font-size="13.5" fill="#34373c" font-weight="600">Analyse des besoins</text>
+<rect x="225.0" y="89" width="69.6" height="14" rx="4.500" fill="#2c6aad"/>
+<path d="M12 112H618" stroke="#e4dfd4"/>
+<text x="20" y="133" font-size="13.5" fill="#34373c" font-weight="600">Diagramme de Gantt</text>
+<rect x="225.0" y="121" width="69.6" height="14" rx="4.500" fill="#2c6aad"/>
+<path d="M12 144H618" stroke="#e4dfd4"/>
+<text x="20" y="165" font-size="13.5" fill="#34373c" font-weight="600">Maquette avec adressage</text>
+<rect x="225.0" y="153" width="69.6" height="14" rx="4.500" fill="#2c6aad"/>
+<path d="M12 176H618" stroke="#e4dfd4"/>
+<text x="20" y="197" font-size="13.5" fill="#34373c" font-weight="600">Packet Tracer opérationnel</text>
+<rect x="225.0" y="185" width="69.6" height="14" rx="4.500" fill="#2c6aad"/>
+<path d="M12 208H618" stroke="#e4dfd4"/>
+<text x="20" y="229" font-size="13.5" fill="#34373c" font-weight="600">Réalisation avec le matériel</text>
+<rect x="304.6" y="217" width="308.4" height="14" rx="4.500" fill="#2c6aad"/>
+<path d="M12 240H618" stroke="#e4dfd4"/>
+<text x="20" y="261" font-size="13.5" fill="#34373c" font-weight="600">Tests</text>
+<rect x="304.6" y="249" width="308.4" height="14" rx="4.500" fill="#2c6aad"/>
+</svg>

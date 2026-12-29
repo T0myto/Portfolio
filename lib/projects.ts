@@ -95,6 +95,32 @@ export const projects: Project[] = [
       "Conception et mise en place d'un réseau reliant les services Commercial, Technique et Direction.",
     fullDesc:
       "Projet de formation documenté par une maquette Cisco Packet Tracer et une réalisation avec le matériel disponible. L'architecture répartit les services Commercial et Technique sur des réseaux distincts et place les serveurs dans le réseau Direction. Deux routeurs Cisco assurent l'interconnexion des réseaux ; les postes clients et le serveur Windows sont utilisés pour configurer et tester les services.",
+    images: [
+      {
+        place: "description",
+        src: "/images/interservices/reseau.svg",
+        width: 1260,
+        height: 784,
+        alt: "Schéma du réseau : les services Commercial et Technique sont reliés, chacun par un switch, au routeur R_Comm_Tech. Le serveur de la Direction est relié par un switch au routeur R_Direction. Une liaison série relie les deux routeurs.",
+        caption: "Le schéma du réseau, d’après la maquette Packet Tracer",
+      },
+      {
+        place: "solution",
+        src: "/images/interservices/adressage.svg",
+        width: 1260,
+        height: 980,
+        alt: "Plan d’adressage : Commercial 192.168.10.0, Technique 192.168.20.0 et Direction 192.168.30.0, avec le masque 255.255.255.0 et une passerelle en .254. Le serveur a l’adresse 192.168.30.1. Liaison série 172.16.0.0, masque 255.255.0.0, entre 172.16.0.1 et 172.16.0.2.",
+        caption: "Le plan d’adressage, réseau par réseau",
+      },
+      {
+        place: "result",
+        src: "/images/interservices/gantt.svg",
+        width: 1260,
+        height: 568,
+        alt: "Planning en cinq séances, du 20 novembre au 18 décembre : analyse des besoins, diagramme de Gantt et maquette Packet Tracer à la première séance, puis réalisation avec le matériel et tests. Le document technique est rédigé sur toute la durée.",
+        caption: "Le planning du projet, du 20 novembre au 18 décembre",
+      },
+    ],
     technologies: [
       "Cisco Packet Tracer",
       "Routeurs Cisco 2911",

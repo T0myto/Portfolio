@@ -4,7 +4,7 @@ import { MotionFade } from "@/components/MotionFade";
 import { SectionTitle } from "@/components/SectionTitle";
 import { projects } from "@/lib/projects";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { StatusBadge } from "@/components/StatusBadge";
 
 const projectGroups = [
@@ -108,18 +108,6 @@ export default function ProjetsPage() {
             );
           })}
         </div>
-
-        <MotionFade>
-          <div className="card mt-24 flex flex-col items-start justify-between gap-6 p-8 sm:flex-row sm:items-center">
-            <div>
-              <h2 className="text-xl font-semibold">Vous avez un projet en tête ?</h2>
-              <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">Parlons-en !</p>
-            </div>
-            <Link href="/contact" className="btn-primary">
-              Me contacter <ArrowRight size={16} />
-            </Link>
-          </div>
-        </MotionFade>
       </div>
     </div>
   );

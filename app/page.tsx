@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, ArrowUpRight, Github, Linkedin, MapPin, Network, Server, ShieldCheck } from "lucide-react";
+import { ArrowRight, Github, Linkedin, MapPin, Network, Server, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import { MotionFade } from "@/components/MotionFade";
 import { projects } from "@/lib/projects";
@@ -230,28 +230,6 @@ export default function Home() {
             </div>
           </MotionFade>
         </div>
-      </section>
-
-      <section className="page-container pb-24">
-        <MotionFade>
-          <div className="relative overflow-hidden rounded-3xl bg-neutral-900 px-8 py-14 text-white dark:bg-neutral-900 dark:ring-1 dark:ring-neutral-800 sm:px-14">
-            <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-blue-600/30 blur-3xl" aria-hidden="true" />
-            <div className="relative flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
-              <div className="max-w-xl">
-                <h2 className="text-3xl font-semibold tracking-tight">Envie d’échanger ?</h2>
-                <p className="mt-3 text-neutral-300">
-                  Échangeons sur vos besoins en systèmes, réseaux et infrastructure.
-                </p>
-              </div>
-              <Link
-                href="/contact"
-                className="inline-flex w-fit items-center gap-2 rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-neutral-900 transition-colors hover:bg-blue-50"
-              >
-                Me contacter <ArrowUpRight size={16} />
-              </Link>
-            </div>
-          </div>
-        </MotionFade>
       </section>
     </>
   );

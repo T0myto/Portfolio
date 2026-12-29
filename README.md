@@ -133,6 +133,7 @@ Le site utilise l’App Router de Next.js. Les contenus sont stockés dans des f
 ├── components/                     # Composants réutilisés
 │   ├── Navbar.tsx                  # Navigation, menu mobile et thème
 │   ├── Footer.tsx                  # Pied de page et réseaux sociaux
+│   ├── FooterContact.tsx           # Invitation « Parlons-en » du pied de page
 │   ├── MotionFade.tsx              # Animation d’apparition
 │   ├── SectionTitle.tsx            # En-tête de section
 │   ├── StatusBadge.tsx             # État d’un projet

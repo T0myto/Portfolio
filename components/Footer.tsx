@@ -1,5 +1,5 @@
-import Link from "next/link";
-import { ArrowUpRight, Github, Linkedin } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
+import { FooterContact } from "@/components/FooterContact";
 
 const socialLinks = [
   { icon: Github, label: "GitHub", href: "https://github.com/T0myto" },
@@ -12,28 +12,19 @@ export function Footer() {
   return (
     <footer className="border-t border-neutral-200 bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-950">
       <div className="page-container py-12">
-        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
-          <div className="max-w-sm">
-            <div className="flex items-center gap-3">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-neutral-900 font-mono text-[11px] font-bold text-white dark:bg-white dark:text-neutral-900">TM</span>
-              <span className="text-sm font-semibold text-neutral-900 dark:text-white">Tom Maudet</span>
+        <FooterContact />
+
+        <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+          <div className="flex items-center gap-3">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-neutral-900 font-mono text-[11px] font-bold text-white dark:bg-white dark:text-neutral-900">TM</span>
+            <div>
+              <p className="text-sm font-semibold text-neutral-900 dark:text-white">
+                Tom Maudet
+                <span className="font-normal text-neutral-600 dark:text-neutral-400"> · Technicien systèmes, réseaux & infrastructure</span>
+              </p>
+              <p className="mt-0.5 text-xs text-neutral-500">© {currentYear} Tom Maudet. Tous droits réservés.</p>
             </div>
-            <p className="mt-4 text-sm leading-6 text-neutral-600 dark:text-neutral-400">
-              Technicien systèmes, réseaux & infrastructure. Conception, déploiement et administration d’environnements fiables et sécurisés.
-            </p>
           </div>
-
-          <Link
-            href="/contact"
-            className="inline-flex w-fit items-center gap-1.5 text-sm font-medium text-neutral-600 transition-colors hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white md:pt-1">
-            Contact <ArrowUpRight size={15} />
-          </Link>
-        </div>
-
-        <div className="mt-10 flex flex-col-reverse items-start justify-between gap-4 border-t border-neutral-200 pt-6 dark:border-neutral-800 sm:flex-row sm:items-center">
-          <p className="text-xs text-neutral-500 dark:text-neutral-500">
-            © {currentYear} Tom Maudet. Tous droits réservés.
-          </p>
           <div className="flex gap-2">
             {socialLinks.map((social) => (
               <a

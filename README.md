@@ -13,7 +13,9 @@ Un aperçu de mon parcours, de mes compétences et des projets que je construis,
   <img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-[Explorer le site](#-explorer-le-site) · [Voir quelques projets](#-quelques-projets) · [Démarrer en local](#-démarrer-en-local)
+**[Voir le site en ligne](https://portfolio.tom-maudet.fr)**
+
+[Explorer le site](#-explorer-le-site) · [Veille automatique](#-veille-automatique) · [Quelques projets](#-quelques-projets) · [Démarrer en local](#-démarrer-en-local)
 
 </div>
 
@@ -21,7 +23,7 @@ Un aperçu de mon parcours, de mes compétences et des projets que je construis,
 
 ## ✨ Le portfolio
 
-J’ai créé ce site pour présenter mon parcours et les sujets sur lesquels je travaille. Il rassemble des projets de formation et des projets personnels autour des réseaux, des systèmes, de la domotique et de l’IoT.
+J’ai créé ce site pour présenter mon parcours et les sujets sur lesquels je travaille. Il rassemble des projets de formation et des projets personnels autour des réseaux, des systèmes, de la domotique et de l’IoT, ainsi qu’une veille informatique mise à jour automatiquement.
 
 L’interface s’adapte aux mobiles comme aux grands écrans. Elle propose un thème clair ou sombre, des animations discrètes et des pages de détail pour explorer les projets.
 
@@ -35,8 +37,27 @@ L’interface s’adapte aux mobiles comme aux grands écrans. Elle propose un t
 | `/projets` | Galerie des projets de formation et personnels |
 | `/projets/[slug]` | Détail d’un projet : description, fonctionnalités, défi, solution et résultat |
 | `/certification` | Certifications et justificatifs disponibles |
-| `/veille` | Actualités informatiques, CVE et alertes du CERT-FR, collectées automatiquement |
+| `/veille` | Actualités informatiques et failles de sécurité, mises à jour quatre fois par jour |
 | `/contact` | Liens vers mes profils GitHub et LinkedIn |
+
+## 📡 Veille automatique
+
+La page [Veille](https://portfolio.tom-maudet.fr/veille/) réunit l’actualité informatique et les failles de sécurité à connaître, groupées par jour. Chaque source a son bouton, et une recherche permet de retrouver un produit ou une CVE.
+
+| Onglet | Source | Contenu affiché |
+|:--|:--|:--|
+| Actualités | [IT-Connect](https://www.it-connect.fr/), [Le Monde Informatique](https://www.lemondeinformatique.fr/), [LeMagIT](https://www.lemagit.fr/), [Next](https://next.ink/) | Titres et liens des articles des 14 derniers jours, 30 au plus par média |
+| Failles de sécurité | [CERT-FR](https://www.cert.cyber.gouv.fr/) | Les 10 dernières alertes et les 40 derniers avis |
+| Failles de sécurité | [CISA](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Failles déjà exploitées, signalées depuis 30 jours |
+| Failles de sécurité | [NVD](https://nvd.nist.gov/) | Failles des 7 derniers jours, notées 8 ou plus, sur des produits d’infrastructure |
+
+**Fonctionnement**
+
+1. GitHub Actions lance `scripts/veille.mjs` à 0 h, 6 h, 12 h et 18 h (heure de Paris), ainsi qu’à chaque publication.
+2. Le script lit les flux publics, trie les informations et écrit `public/veille.json`. Aucune clé d’API n’est nécessaire.
+3. Le site est reconstruit avec ces données, puis publié.
+
+Si une source ne répond pas, ses dernières données publiées restent affichées et la page le signale. GitHub peut lancer une collecte avec un peu de retard aux heures de forte charge.
 
 ## 🚀 Quelques projets
 
@@ -47,7 +68,7 @@ L’interface s’adapte aux mobiles comme aux grands écrans. Elle propose un t
       <ul>
         <li><strong>LogoNet</strong> — Infrastructure hybride Windows Server et Debian, services réseau et documentation technique.</li>
         <li><strong>Réseau interservices</strong> — Réseaux Cisco segmentés, routage, DHCP et Active Directory.</li>
-        <li><strong>HomeLab</strong> — Laboratoire personnel en évolution autour de Proxmox, Linux, Docker et de la domotique.</li>
+        <li><strong>HomeLab</strong> — Laboratoire personnel en évolution : Proxmox, Docker, Home Assistant et accès distant par Tailscale.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -72,7 +93,7 @@ L’interface s’adapte aux mobiles comme aux grands écrans. Elle propose un t
   <img src="https://img.shields.io/badge/Lucide-Icônes-F67373?style=flat-square" alt="Lucide" />
 </p>
 
-Le site utilise l’App Router de Next.js. Les contenus sont stockés dans des fichiers TypeScript du dépôt : aucune base de données ni aucun service externe ne sont nécessaires pour afficher les pages.
+Le site utilise l’App Router de Next.js. Les contenus sont stockés dans des fichiers du dépôt : il n’y a ni base de données ni serveur. Seule la veille interroge des sources externes, au moment de la construction du site et jamais depuis le navigateur du visiteur.
 
 ## 🗂️ Arborescence principale
 
@@ -80,7 +101,7 @@ Le site utilise l’App Router de Next.js. Les contenus sont stockés dans des f
 .
 ├── .github/
 │   └── workflows/
-│       └── deploy-pages.yml        # Publication automatique sur GitHub Pages
+│       └── deploy-pages.yml        # Collecte de la veille et publication sur GitHub Pages
 ├── app/                            # Pages et routes Next.js
 │   ├── page.tsx                    # Accueil
 │   ├── layout.tsx                  # Mise en page commune et métadonnées
@@ -94,8 +115,8 @@ Le site utilise l’App Router de Next.js. Les contenus sont stockés dans des f
 │   │       └── page.tsx            # Détail dynamique d’un projet
 │   ├── certification/
 │   │   └── page.tsx                # Certifications et documents
-│   ├── certifications/
-│   │   └── page.tsx                # Page de certifications complémentaire
+│   ├── veille/
+│   │   └── page.tsx                # Veille : actualités et failles de sécurité
 │   └── contact/
 │       └── page.tsx                # Réseaux sociaux
 ├── components/                     # Composants réutilisés
@@ -103,17 +124,23 @@ Le site utilise l’App Router de Next.js. Les contenus sont stockés dans des f
 │   ├── Footer.tsx                  # Pied de page et réseaux sociaux
 │   ├── MotionFade.tsx              # Animation d’apparition
 │   ├── SectionTitle.tsx            # En-tête de section
+│   ├── StatusBadge.tsx             # État d’un projet
+│   ├── VeilleBoard.tsx             # Onglets, sources, recherche et liste de la veille
 │   └── Providers.tsx               # Thème et configuration des animations
 ├── lib/                            # Données affichées dans le portfolio
 │   ├── projects.ts                 # Projets et leurs détails
 │   ├── experiences.ts              # Expériences professionnelles
 │   ├── certifications.ts           # Certifications et justificatifs
-│   └── skills.ts                   # Catégories de compétences
+│   ├── skills.ts                   # Catégories de compétences
+│   └── veille.ts                   # Types et données de la veille
 ├── public/
 │   ├── favicon.svg
-│   ├── certifications/             # Justificatifs PDF
+│   ├── certifications/             # Justificatifs PDF, badges et logos
 │   ├── robots.txt
-│   └── sitemap.xml
+│   ├── sitemap.xml
+│   └── veille.json                 # Données de la veille, générées par le script
+├── scripts/
+│   └── veille.mjs                  # Collecte des actualités et des failles
 ├── styles/
 │   └── globals.css                 # Styles globaux
 ├── eslint.config.mjs               # Configuration ESLint
@@ -139,15 +166,16 @@ Le site est alors accessible à l’adresse [http://localhost:3000](http://local
 
 Le site est hébergé gratuitement avec **GitHub Pages** et accessible à l’adresse [https://portfolio.tom-maudet.fr](https://portfolio.tom-maudet.fr). La zone DNS de ce domaine est gérée chez **Cloudflare** ; Cloudflare dirige le domaine vers GitHub Pages, qui sert le site.
 
-À chaque push sur la branche `main`, GitHub Actions génère le site statique et le publie sur GitHub Pages. La configuration du domaine personnalisé se fait dans **Settings → Pages** dans le dépôt GitHub, tandis que ses enregistrements DNS se gèrent dans le tableau de bord Cloudflare. La publication reste automatique après chaque push.
+À chaque push sur la branche `main`, et quatre fois par jour pour la veille, GitHub Actions génère le site statique et le publie sur GitHub Pages. La configuration du domaine personnalisé se fait dans **Settings → Pages** dans le dépôt GitHub, tandis que ses enregistrements DNS se gèrent dans le tableau de bord Cloudflare.
 
-Les pages de projets sont générées à partir de `lib/projects.ts` pendant le build. Le site publié est statique : pour rendre un changement de contenu visible, il faut donc le pousser sur la branche `main`.
+Les pages de projets sont générées à partir de `lib/projects.ts` pendant le build. Le site publié est statique : en dehors de la veille, un changement de contenu n’est visible qu’une fois poussé sur la branche `main`.
 
 | Commande | Utilité |
 |:--|:--|
 | `npm run dev` | Démarrer le serveur de développement |
 | `npm run lint` | Vérifier le code avec ESLint |
 | `npm run build` | Compiler le projet et vérifier les types |
+| `npm run veille` | Actualiser les données de la veille en local |
 
 ## ✏️ Mettre à jour le contenu
 
@@ -157,6 +185,7 @@ Les données du portfolio sont séparées des pages afin de faciliter leur modif
 - **Ajouter une expérience** : renseigner `lib/experiences.ts` avec le poste, l’organisme, la période, les technologies et les missions.
 - **Ajouter une compétence** : ajouter une catégorie et ses éléments dans `lib/skills.ts`.
 - **Ajouter une certification** : compléter `lib/certifications.ts` et placer le certificat PDF ainsi que, si disponible, son badge dans `public/certifications/`, puis renseigner leurs chemins publics.
+- **Régler la veille** : les médias (`newsFeeds`), les produits suivis (`infrastructureVendors`) et la note minimale (`MIN_SCORE`) se changent dans `scripts/veille.mjs`. Un nouveau média doit aussi être ajouté dans `components/VeilleBoard.tsx`, avec sa présentation et son bouton. Le fichier `public/veille.json` est généré : il ne faut pas le modifier à la main.
 - **Modifier l’interface** : les pages se trouvent dans `app/`, les éléments partagés dans `components/` et les styles globaux dans `styles/globals.css`.
 
 ## 🤝 Restons en contact

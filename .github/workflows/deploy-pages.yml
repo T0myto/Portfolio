@@ -4,6 +4,10 @@ on:
   push:
     branches:
       - main
+  # Rafraîchit la page Veille à 0 h, 6 h, 12 h et 18 h, heure de Paris.
+  schedule:
+    - cron: "0 0,6,12,18 * * *"
+      timezone: "Europe/Paris"
   workflow_dispatch:
 
 permissions:
@@ -30,6 +34,10 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Collect news and CVEs
+        continue-on-error: true
+        run: npm run veille
 
       - name: Configure GitHub Pages
         id: pages
@@ -58,3 +66,16 @@ jobs:
       - name: Publish to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # GitHub coupe les tâches planifiées après 60 jours sans activité sur le dépôt.
+  # Réactiver le workflow à chaque passage évite que la veille s'arrête toute seule.
+  keep-schedule-active:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Re-enable this workflow
+        run: gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-pages.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

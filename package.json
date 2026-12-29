@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "veille": "node scripts/veille.mjs"
   },
   "dependencies": {
     "framer-motion": "^13.5.0",

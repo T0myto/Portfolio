@@ -16,7 +16,8 @@ const navItems = [
   { label: "Compétences", href: "/competences" },
   { label: "Expériences", href: "/experiences" },
   { label: "Projets", href: "/projets" },
-  { label: "Certifications", href: "/certification" }
+  { label: "Certifications", href: "/certification" },
+  { label: "Veille", href: "/veille" }
 ];
 
 function normalize(path: string) {
@@ -58,7 +59,7 @@ export function Navbar() {
           <span className="text-sm">Tom Maudet</span>
         </Link>
 
-        <div className="hidden items-center gap-1 md:flex">
+        <div className="hidden items-center gap-1 lg:flex">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -84,7 +85,7 @@ export function Navbar() {
 
           <Link
             href="/contact"
-            className="hidden items-center gap-1.5 rounded-lg bg-neutral-900 px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-700 dark:bg-white dark:text-neutral-900 dark:hover:bg-blue-100 md:inline-flex">
+            className="hidden items-center gap-1.5 rounded-lg bg-neutral-900 px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-700 dark:bg-white dark:text-neutral-900 dark:hover:bg-blue-100 lg:inline-flex">
             Contact <ArrowUpRight size={15} />
           </Link>
 
@@ -92,7 +93,7 @@ export function Navbar() {
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? "Fermer le menu" : "Ouvrir le menu"}
             aria-expanded={isOpen}
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-neutral-200 text-neutral-700 dark:border-neutral-700 dark:text-neutral-200 md:hidden">
+            className="flex h-9 w-9 items-center justify-center rounded-lg border border-neutral-200 text-neutral-700 dark:border-neutral-700 dark:text-neutral-200 lg:hidden">
             {isOpen ? <X size={18} /> : <Menu size={18} />}
           </button>
         </div>
@@ -104,7 +105,7 @@ export function Navbar() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.18 }}
-              className="absolute left-0 right-0 top-full border-b border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-950 md:hidden">
+              className="absolute left-0 right-0 top-full border-b border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-950 lg:hidden">
               <div className="page-container space-y-1 py-4">
                 {[...navItems, { label: "Contact", href: "/contact" }].map((item) => (
                   <Link

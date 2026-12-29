@@ -35,6 +35,7 @@ L’interface s’adapte aux mobiles comme aux grands écrans. Elle propose un t
 | `/projets` | Galerie des projets de formation et personnels |
 | `/projets/[slug]` | Détail d’un projet : description, fonctionnalités, défi, solution et résultat |
 | `/certification` | Certifications et justificatifs disponibles |
+| `/veille` | Actualités informatiques, CVE et alertes du CERT-FR, collectées automatiquement |
 | `/contact` | Liens vers mes profils GitHub et LinkedIn |
 
 ## 🚀 Quelques projets

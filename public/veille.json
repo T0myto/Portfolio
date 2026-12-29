@@ -1,0 +1,2061 @@
+{
+ "generatedAt": "2026-12-29T17:32:15.457Z",
+ "sources": [
+  {
+   "name": "CERT-FR (alertes)",
+   "updatedAt": "2026-12-29T17:32:15.457Z",
+   "ok": true
+  },
+  {
+   "name": "CERT-FR (avis)",
+   "updatedAt": "2026-12-29T17:32:15.457Z",
+   "ok": true
+  },
+  {
+   "name": "IT-Connect",
+   "updatedAt": "2026-12-29T17:32:15.457Z",
+   "ok": true
+  },
+  {
+   "name": "Le Monde Informatique",
+   "updatedAt": "2026-12-29T17:32:15.457Z",
+   "ok": true
+  },
+  {
+   "name": "LeMagIT",
+   "updatedAt": "2026-12-29T17:32:15.457Z",
+   "ok": true
+  },
+  {
+   "name": "Next",
+   "updatedAt": "2026-12-29T17:32:15.457Z",
+   "ok": true
+  },
+  {
+   "name": "NVD et CISA KEV",
+   "updatedAt": "2026-12-29T17:32:15.457Z",
+   "ok": true
+  }
+ ],
+ "news": [
+  {
+   "title": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
+   "url": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/",
+   "source": "Next",
+   "date": "2026-12-29T16:24:57.000Z",
+   "topic": "Cloud & virtualisation"
+  },
+  {
+   "title": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
+   "url": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/",
+   "source": "Next",
+   "date": "2026-12-29T16:11:31.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Google confirme le vol de code de deux modèles Gemini 4",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T16:07:58.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS",
+   "url": "https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/",
+   "source": "IT-Connect",
+   "date": "2026-12-29T15:58:00.000Z",
+   "topic": "Systèmes"
+  },
+  {
+   "title": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T15:28:04.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+   "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+   "source": "Next",
+   "date": "2026-12-29T15:25:11.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
+   "url": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
+   "source": "IT-Connect",
+   "date": "2026-12-29T15:16:20.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T15:15:50.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Attaque de Cuba par les États-Unis : des soupçons de paris d’initiés sur Polymarket",
+   "url": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/",
+   "source": "Next",
+   "date": "2026-12-29T15:11:15.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T14:56:49.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T14:45:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Gmail fait une croix sur Gmailify et la récupération des courriels par POP",
+   "url": "https://next.ink/brief-article/gmail-fait-une-croix-sur-gmailify-et-la-recuperation-des-courriels-par-pop/",
+   "source": "Next",
+   "date": "2026-12-29T14:15:46.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T14:00:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T13:24:53.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T12:10:15.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T11:32:24.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Citrix alerte sur un piratage de son service de gestion des terminaux",
+   "url": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+   "source": "Next",
+   "date": "2026-12-29T10:58:51.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Développer avec des agents d’IA : sept niveaux de maturité",
+   "url": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
+   "source": "LeMagIT",
+   "date": "2026-12-29T10:04:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
+   "url": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T09:18:14.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Les éditeurs tiennent leurs prix, les ESN plient",
+   "url": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient",
+   "source": "LeMagIT",
+   "date": "2026-12-29T09:16:00.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T09:14:34.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
+   "url": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/",
+   "source": "Next",
+   "date": "2026-12-29T09:13:56.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T08:06:34.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+   "url": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+   "source": "IT-Connect",
+   "date": "2026-12-29T08:00:00.000Z",
+   "topic": "Systèmes"
+  },
+  {
+   "title": "[Màj] Anthropic reconnait la collecte des données de configuration d’appareils via Claude",
+   "url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+   "source": "Next",
+   "date": "2026-12-29T07:57:01.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony",
+   "url": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
+   "source": "Next",
+   "date": "2026-12-29T07:07:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Liaison, espionnage et puces NVIDIA : la justice singapourienne poursuit Megaspeed",
+   "url": "https://next.ink/275867/liaison-espionnage-et-puces-nvidia-la-justice-singapourienne-poursuit-megaspeed/",
+   "source": "Next",
+   "date": "2026-12-29T06:12:36.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+   "url": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T22:54:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+   "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T22:18:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+   "url": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T21:35:52.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
+   "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+   "source": "Next",
+   "date": "2026-12-28T20:28:14.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
+   "url": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T17:00:00.000Z",
+   "topic": "Cloud & virtualisation"
+  },
+  {
+   "title": "Un remaster pour le fond d’écran de Windows XP, sans IA ni réunion interminable",
+   "url": "https://next.ink/brief-article/un-remaster-pour-le-fond-decran-de-windows-xp-sans-ia-ni-reunion-interminable/",
+   "source": "Next",
+   "date": "2026-12-28T15:36:11.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+   "url": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T15:36:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-28T15:18:04.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
+   "url": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T14:57:16.000Z",
+   "topic": "Cloud & virtualisation"
+  },
+  {
+   "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-28T14:32:02.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-28T14:27:14.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
+   "url": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/",
+   "source": "Next",
+   "date": "2026-12-28T14:23:39.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-28T14:12:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Des fabricants de consoles rétro épinglés pour leur recours à des puces mémoire Flash usagées",
+   "url": "https://next.ink/275753/des-fabricants-de-consoles-retro-epingles-pour-leur-recours-a-des-puces-memoire-flash-usagees/",
+   "source": "Next",
+   "date": "2026-12-28T13:26:34.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "2026, l’année des véritables débuts de l’inférence locale",
+   "url": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
+   "source": "LeMagIT",
+   "date": "2026-12-28T12:17:00.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Le code source de Windows 3.1, truffé de blagues de dev’ de 1992, a fuité sur archive.org",
+   "url": "https://next.ink/brief-article/le-code-source-de-windows-3-1-truffe-de-blagues-de-dev-de-1992-a-fuite-sur-archive-org/",
+   "source": "Next",
+   "date": "2026-12-28T10:37:33.000Z",
+   "topic": "Systèmes"
+  },
+  {
+   "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-28T10:33:47.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+   "url": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T10:00:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Amendes.gouv.fr toujours suspendu, quatre jours après une suspicion d’attaque",
+   "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/",
+   "source": "Next",
+   "date": "2026-12-28T09:52:25.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "SecNumCloud : France 2030 met 75 millions € pour développer les services d’IA « de confiance »",
+   "url": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+   "source": "LeMagIT",
+   "date": "2026-12-28T08:55:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
+   "url": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
+   "source": "Next",
+   "date": "2026-12-28T08:48:59.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Starshield : SpaceX reconnaît avoir imposé des restrictions à l’armée ukrainienne",
+   "url": "https://next.ink/275663/starshield-spacex-reconnait-avoir-impose-des-restrictions-a-larmee-ukrainienne/",
+   "source": "Next",
+   "date": "2026-12-28T08:08:23.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
+   "url": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T08:00:00.000Z",
+   "topic": "Systèmes"
+  },
+  {
+   "title": "MATCH Act : Donald Trump dit non à une loi qu’il va laisser passer",
+   "url": "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/",
+   "source": "Next",
+   "date": "2026-12-28T06:53:27.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
+   "url": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T06:15:00.000Z",
+   "topic": "Systèmes"
+  },
+  {
+   "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+   "url": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+   "source": "IT-Connect",
+   "date": "2026-12-28T05:00:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+   "url": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+   "source": "IT-Connect",
+   "date": "2026-12-27T18:39:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+   "url": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+   "source": "IT-Connect",
+   "date": "2026-12-27T17:16:50.000Z",
+   "topic": "Systèmes"
+  },
+  {
+   "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-25T15:27:38.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T18:19:58.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Next vous souhaite un joyeux réveillon de Noël !",
+   "url": "https://next.ink/275626/next-vous-souhaite-un-joyeux-reveillon-de-noel/",
+   "source": "Next",
+   "date": "2026-12-24T16:17:00.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
+   "url": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T16:00:00.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T15:21:41.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash",
+   "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+   "source": "Next",
+   "date": "2026-12-24T15:06:29.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
+   "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T14:17:25.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1",
+   "url": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
+   "source": "Next",
+   "date": "2026-12-24T14:15:16.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+   "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+   "source": "Next",
+   "date": "2026-12-24T14:03:27.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
+   "url": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T13:30:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T12:30:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
+   "url": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
+   "source": "Next",
+   "date": "2026-12-24T11:26:10.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+   "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+   "source": "LeMagIT",
+   "date": "2026-12-24T11:20:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Huit façons d’apprendre avec l’IA au travail",
+   "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T10:45:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+   "url": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+   "source": "LeMagIT",
+   "date": "2026-12-24T10:09:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T10:00:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
+   "url": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
+   "source": "Next",
+   "date": "2026-12-24T09:26:05.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Anthropic précise quelles données les entreprises peuvent extraire de Claude",
+   "url": "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T09:05:17.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T08:00:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Un Mac Classic passe deux ans sur un toit au Canada et il fonctionne toujours",
+   "url": "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/",
+   "source": "Next",
+   "date": "2026-12-24T07:42:00.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "#LIDD : la meilleure manière de jouer à GTA VI",
+   "url": "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/",
+   "source": "Next",
+   "date": "2026-12-24T06:50:22.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
+   "url": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+   "source": "LeMagIT",
+   "date": "2026-12-24T06:33:00.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
+   "url": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
+   "source": "Next",
+   "date": "2026-12-23T17:05:08.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA",
+   "url": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
+   "source": "Next",
+   "date": "2026-12-23T16:34:09.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Nvidia prépare une direction collégiale en cas de départ de Jensen Huang",
+   "url": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-23T16:11:09.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt",
+   "url": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/",
+   "source": "Next",
+   "date": "2026-12-23T15:04:12.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache",
+   "url": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache",
+   "source": "LeMagIT",
+   "date": "2026-12-23T13:51:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "En 2026, les datacenters IA redessinent la carte des câbles sous-marins",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-23T12:02:42.000Z",
+   "topic": "Réseaux"
+  },
+  {
+   "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
+   "url": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
+   "source": "LeMagIT",
+   "date": "2026-12-23T11:47:00.000Z",
+   "topic": "Cloud & virtualisation"
+  },
+  {
+   "title": "Comment Back Market analyse l’empreinte environnementale de l’IA",
+   "url": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
+   "source": "LeMagIT",
+   "date": "2026-12-23T11:24:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
+   "url": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
+   "source": "LeMagIT",
+   "date": "2026-12-23T03:57:00.000Z",
+   "topic": "Cloud & virtualisation"
+  },
+  {
+   "title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS",
+   "url": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS",
+   "source": "LeMagIT",
+   "date": "2026-12-22T13:21:00.000Z",
+   "topic": "Cloud & virtualisation"
+  },
+  {
+   "title": "SAP rachète le Français Pigment pour en faire sa future plateforme de planification de référence",
+   "url": "https://www.lemagit.fr/actualites/366656156/SAP-rachete-le-francais-Pigment-pour-en-faire-sa-future-plateforme-de-planification-de-reference",
+   "source": "LeMagIT",
+   "date": "2026-12-22T10:27:00.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite",
+   "url": "https://www.lemagit.fr/actualites/366656193/Controle-de-lIA-les-USA-adoptent-une-loi-a-la-severite-inedite",
+   "source": "LeMagIT",
+   "date": "2026-12-22T09:23:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens",
+   "url": "https://www.lemagit.fr/actualites/366656154/Claude-Opus-56-et-Sonnet-56-Anthropic-maitrise-un-peu-mieux-la-generation-de-tokens",
+   "source": "LeMagIT",
+   "date": "2026-12-22T08:41:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Le jeudi où la Pologne a frôlé la panne sèche",
+   "url": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
+   "source": "LeMagIT",
+   "date": "2026-12-21T13:25:00.000Z",
+   "topic": "Autres"
+  },
+  {
+   "title": "Barracuda, Cisco, SonicWall, SAP NetWeaver... la valse des vulnérabilités critiques se poursuit",
+   "url": "https://www.lemagit.fr/actualites/366656065/Barracuda-Cisco-SonicWall-SAP-NetWeaver-la-valse-des-vulnerabilites-critiques-se-poursuit",
+   "source": "LeMagIT",
+   "date": "2026-12-21T12:44:00.000Z",
+   "topic": "Cybersécurité"
+  },
+  {
+   "title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
+   "url": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
+   "source": "LeMagIT",
+   "date": "2026-12-21T09:55:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Pernod Ricard passe ses agents IA à l’alambic",
+   "url": "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic",
+   "source": "LeMagIT",
+   "date": "2026-12-21T09:22:00.000Z",
+   "topic": "IA"
+  },
+  {
+   "title": "Serveurs : la virtualisation de la RAM sur SSD s’impose",
+   "url": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose",
+   "source": "LeMagIT",
+   "date": "2026-12-21T05:46:00.000Z",
+   "topic": "Cloud & virtualisation"
+  }
+ ],
+ "cert": [
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1755",
+   "title": "Vulnérabilité dans HestiaCP",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+   "date": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1756",
+   "title": "Multiples vulnérabilités dans easypanel",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+   "date": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1754",
+   "title": "Vulnérabilité dans Forgejo",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   "date": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-025",
+   "title": "[Màj] Multiples vulnérabilités dans les produits Papercut",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   "date": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1753",
+   "title": "Vulnérabilité dans Apache Tomcat",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+   "date": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1751",
+   "title": "Vulnérabilité dans Evidian Web Access Manager",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1752",
+   "title": "Vulnérabilité dans MongoDB Ops Manager",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1747",
+   "title": "Vulnérabilité dans PingIdentity PingAM",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+   "date": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1748",
+   "title": "Multiples vulnérabilités dans les produits Apple",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+   "date": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1749",
+   "title": "Vulnérabilité dans les produits Vitejs",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+   "date": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1750",
+   "title": "Vulnérabilité dans les produits Carel",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+   "date": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-024",
+   "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+   "date": "2026-12-18T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1745",
+   "title": "Vulnérabilité dans Node.js",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+   "date": "2026-12-18T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1746",
+   "title": "Vulnérabilité dans le noyau Linux (DirtyWrap)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+   "date": "2026-12-18T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-023",
+   "title": "Vulnérabilité dans Cisco ASA et FTD",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1741",
+   "title": "Vulnérabilité dans Drupal",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1742",
+   "title": "Multiples vulnérabilités dans les produits Cisco",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1744",
+   "title": "Vulnérabilité dans Keycloak",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1743",
+   "title": "Multiples vulnérabilités dans PHP",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+   "date": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1739",
+   "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+   "date": "2026-12-16T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1740",
+   "title": "Compromission de l'environnement de développement Redis",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+   "date": "2026-12-16T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1738",
+   "title": "Vulnérabilité dans GitLab",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+   "date": "2026-12-15T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1737",
+   "title": "Multiples vulnérabilités dans Xen",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+   "date": "2026-12-14T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1722",
+   "title": "Vulnérabilité dans Microsoft Windows",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1723",
+   "title": "Multiples vulnérabilités dans Siemens Desigo CC",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1724",
+   "title": "Multiples vulnérabilités dans les produits Citrix",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1725",
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1726",
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1727",
+   "title": "Multiples vulnérabilités dans Samba",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1728",
+   "title": "Multiples vulnérabilités dans PostgreSQL",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1729",
+   "title": "Vulnérabilité dans Stormshield Network Security",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1730",
+   "title": "Vulnérabilité dans Traefik",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1731",
+   "title": "Multiples vulnérabilités dans Microsoft Windows",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1732",
+   "title": "Multiples vulnérabilités dans les produits Microsoft",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1733",
+   "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1734",
+   "title": "Multiples vulnérabilités dans le noyau Linux de SUSE",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1735",
+   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1736",
+   "title": "Multiples vulnérabilités dans les produits IBM",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-022",
+   "title": "Vulnérabilité dans Cisco Secure Email Gateway",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+   "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1721",
+   "title": "Multiples vulnérabilités dans Papercut",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+   "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1718",
+   "title": "Multiples vulnérabilités dans les produits Fortinet",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+   "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-021",
+   "title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-020",
+   "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1704",
+   "title": "Multiples vulnérabilités dans les produits Ivanti",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-019",
+   "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+   "date": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-018",
+   "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+   "date": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1622",
+   "title": "Multiples vulnérabilités dans les produits VMware",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+   "date": "2026-11-25T00:00:00.000Z"
+  },
+  {
+   "kind": "avis",
+   "ref": "CERTFR-2026-AVI-1569",
+   "title": "Multiples vulnérabilités dans les produits Mitel",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
+   "date": "2026-11-19T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-016",
+   "title": "Vulnérabilité dans Oracle Java SE",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+   "date": "2026-11-18T00:00:00.000Z"
+  },
+  {
+   "kind": "alerte",
+   "ref": "CERTFR-2026-ALE-017",
+   "title": "Multiples vulnérabilités dans F5 NGINX",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+   "date": "2026-11-18T00:00:00.000Z"
+  }
+ ],
+ "cves": [
+  {
+   "id": "CVE-2026-158422",
+   "product": "TP-Link Deco W8100 v1.6",
+   "weakness": "Injection de commandes système",
+   "score": 8.5,
+   "cvss": "4.0",
+   "date": "2026-12-28T23:18:32.703Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158185",
+   "product": "TP-Link Deco X50-5G v1",
+   "weakness": "Traversée de répertoires",
+   "score": 8.5,
+   "cvss": "4.0",
+   "date": "2026-12-28T22:19:27.017Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-161184",
+   "product": "OpenBSD OpenSSH",
+   "weakness": "",
+   "score": 8.2,
+   "cvss": "3.1",
+   "date": "2026-12-28T18:19:54.537Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-139968",
+   "product": "Six Apart Movable Type",
+   "weakness": "Injection de code",
+   "score": 9.8,
+   "cvss": "3.0",
+   "date": "2026-12-28T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-152654",
+   "product": "SonicWall SMA1000 Appliances",
+   "weakness": "Contournement d'authentification",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-28T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155261",
+   "product": "Rocket Software Rocket Terminal Emulator",
+   "weakness": "Authentification manquante",
+   "score": 7.2,
+   "cvss": "3.1",
+   "date": "2026-12-28T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-55802",
+   "product": "MinIO AIStor",
+   "weakness": "",
+   "score": 8.7,
+   "cvss": "4.0",
+   "date": "2026-12-27T06:18:08.137Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-71196",
+   "product": "OpenStack Glance",
+   "weakness": "Requête forgée côté serveur (SSRF)",
+   "score": 8.3,
+   "cvss": "4.0",
+   "date": "2026-12-26T05:19:59.890Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-160085",
+   "product": "Portainer",
+   "weakness": "Autorisation manquante",
+   "score": 8.3,
+   "cvss": "3.1",
+   "date": "2026-12-26T02:18:53.980Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-132820",
+   "product": "strongSwan",
+   "weakness": "Validation de certificat incorrecte",
+   "score": 8.2,
+   "cvss": "3.1",
+   "date": "2026-12-25T20:18:18.783Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-159548",
+   "product": "Red Hat OpenShift Container Platform 4",
+   "weakness": "",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-24T18:19:06.377Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-159039",
+   "product": "PostgreSQL psqlODBC",
+   "weakness": "Lecture hors limites",
+   "score": 8.1,
+   "cvss": "3.1",
+   "date": "2026-12-24T15:18:08.260Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-157950",
+   "product": "Red Hat build of Apicurio Registry 3",
+   "weakness": "",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-24T15:18:06.620Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-143923",
+   "product": "Dell Unisphere for PowerMax",
+   "weakness": "Injection SQL",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-24T15:18:05.567Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-128940",
+   "product": "Dell System Update",
+   "weakness": "Débordement d'entier",
+   "score": 8.1,
+   "cvss": "3.1",
+   "date": "2026-12-24T15:18:05.053Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-128932",
+   "product": "Dell System Update",
+   "weakness": "",
+   "score": 8,
+   "cvss": "3.1",
+   "date": "2026-12-24T15:18:04.730Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-128930",
+   "product": "Dell System Update",
+   "weakness": "Vérification de signature incorrecte",
+   "score": 8.1,
+   "cvss": "3.1",
+   "date": "2026-12-24T15:18:04.560Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-128955",
+   "product": "Dell System Update",
+   "weakness": "Débordement de pile",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-24T14:19:33.940Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-128953",
+   "product": "Dell System Update",
+   "weakness": "Traversée de répertoires",
+   "score": 9,
+   "cvss": "3.1",
+   "date": "2026-12-24T14:19:33.767Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-128949",
+   "product": "Dell System Update",
+   "weakness": "",
+   "score": 8.2,
+   "cvss": "3.1",
+   "date": "2026-12-24T14:19:33.600Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-157201",
+   "product": "N-able MailAssure",
+   "weakness": "Autorisation incorrecte",
+   "score": 8.7,
+   "cvss": "4.0",
+   "date": "2026-12-23T20:19:39.230Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-157200",
+   "product": "N-able MailAssure",
+   "weakness": "Autorisation incorrecte",
+   "score": 8.7,
+   "cvss": "4.0",
+   "date": "2026-12-23T20:19:39.087Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-52728",
+   "product": "pluginsGLPI genericobject",
+   "weakness": "Injection de commandes système",
+   "score": 8.9,
+   "cvss": "4.0",
+   "date": "2026-12-23T19:18:30.897Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155258",
+   "product": "TP-Link Tapo RV20 Max",
+   "weakness": "Injection de commandes système",
+   "score": 8.5,
+   "cvss": "4.0",
+   "date": "2026-12-23T19:18:09.227Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158983",
+   "product": "webmin",
+   "weakness": "Autorisation incorrecte",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-23T18:19:25.960Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158196",
+   "product": "Red Hat OpenShift Container Platform 4",
+   "weakness": "Gestion des privilèges incorrecte",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-23T17:18:15.123Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158195",
+   "product": "Red Hat OpenShift API for Data Protection",
+   "weakness": "Gestion des privilèges incorrecte",
+   "score": 8.1,
+   "cvss": "3.1",
+   "date": "2026-12-23T17:18:14.997Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158191",
+   "product": "Red Hat Confidential Compute Attestation",
+   "weakness": "Gestion des privilèges incorrecte",
+   "score": 9.9,
+   "cvss": "3.1",
+   "date": "2026-12-23T17:18:14.817Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158924",
+   "product": "Mitel MiCollab",
+   "weakness": "Injection de commandes",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-23T16:19:50.620Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158923",
+   "product": "Mitel MiCollab",
+   "weakness": "Injection de commandes",
+   "score": 10,
+   "cvss": "3.1",
+   "date": "2026-12-23T16:19:50.450Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158921",
+   "product": "Mitel MiCollab",
+   "weakness": "Injection de commandes",
+   "score": 10,
+   "cvss": "3.1",
+   "date": "2026-12-23T16:19:50.277Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158912",
+   "product": "Mitel MiCollab",
+   "weakness": "Injection de commandes",
+   "score": 10,
+   "cvss": "3.1",
+   "date": "2026-12-23T16:19:50.097Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158908",
+   "product": "Red Hat Enterprise Linux 10",
+   "weakness": "Injection de code",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-23T16:19:49.910Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-144980",
+   "product": "Six Apart Movable Type",
+   "weakness": "",
+   "score": 7.5,
+   "cvss": "3.0",
+   "date": "2026-12-23T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-156442",
+   "product": "Quantum CatDV",
+   "weakness": "Injection SQL",
+   "score": 8.1,
+   "cvss": "3.1",
+   "date": "2026-12-23T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-156441",
+   "product": "Quantum CatDV",
+   "weakness": "Authentification manquante",
+   "score": 9.1,
+   "cvss": "3.1",
+   "date": "2026-12-23T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-125615",
+   "product": "Six Apart Movable Type",
+   "weakness": "Injection de commandes système",
+   "score": 9.8,
+   "cvss": "3.0",
+   "date": "2026-12-23T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158251",
+   "product": "Proxmox Server Solutions libpve-network-api-perl",
+   "weakness": "Injection de commandes système",
+   "score": 9.1,
+   "cvss": "3.1",
+   "date": "2026-12-22T23:18:32.437Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-156609",
+   "product": "Elastic Cloud Enterprise",
+   "weakness": "Autorisation manquante",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-22T23:18:25.457Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158192",
+   "product": "Red Hat Confidential Compute Attestation",
+   "weakness": "Gestion des privilèges incorrecte",
+   "score": 9.9,
+   "cvss": "3.1",
+   "date": "2026-12-22T21:18:10.877Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-142621",
+   "product": "Grafana OSS",
+   "weakness": "Accès concurrent",
+   "score": 9.2,
+   "cvss": "4.0",
+   "date": "2026-12-22T21:18:08.613Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-158189",
+   "product": "Red Hat Multicluster Global Hub",
+   "weakness": "Gestion des privilèges incorrecte",
+   "score": 9.9,
+   "cvss": "3.1",
+   "date": "2026-12-22T20:19:33.263Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-156448",
+   "product": "Yealink MeetingBar A40",
+   "weakness": "Injection de commandes système",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-22T18:19:41.730Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-156447",
+   "product": "Yealink MeetingBar A40",
+   "weakness": "Traversée de répertoires",
+   "score": 9.6,
+   "cvss": "3.1",
+   "date": "2026-12-22T18:19:41.573Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155942",
+   "product": "Red Hat Connectivity Link 1.5",
+   "weakness": "",
+   "score": 8.1,
+   "cvss": "3.1",
+   "date": "2026-12-22T18:19:40.183Z",
+   "exploited": false,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-138442",
+   "product": "ServiceNow AI Platform",
+   "weakness": "",
+   "score": 10,
+   "cvss": "3.1",
+   "date": "2026-12-22T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-145459",
+   "product": "Apple iOS and iPadOS",
+   "weakness": "Injection SQL",
+   "score": 7,
+   "cvss": "3.1",
+   "date": "2026-12-22T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-152070",
+   "product": "Acronis Backup",
+   "weakness": "Autorisation incorrecte",
+   "score": 8.8,
+   "cvss": "3.0",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-152079",
+   "product": "Acronis Backup",
+   "weakness": "Injection de commandes système",
+   "score": 8.8,
+   "cvss": "3.0",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146888",
+   "product": "Mitel MiCollab",
+   "weakness": "Injection de commandes système",
+   "score": 9,
+   "cvss": "3.1",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146879",
+   "product": "Mitel MiCollab",
+   "weakness": "Identifiants codés en dur",
+   "score": 6.5,
+   "cvss": "3.1",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146868",
+   "product": "Mitel MiCollab and MiVoice",
+   "weakness": "Envoi de fichier non contrôlé",
+   "score": 9.9,
+   "cvss": "3.1",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146859",
+   "product": "Mitel MiCollab",
+   "weakness": "Injection de commandes système",
+   "score": 7.2,
+   "cvss": "3.1",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-146857",
+   "product": "Mitel MiCollab",
+   "weakness": "Injection SQL",
+   "score": 7.2,
+   "cvss": "3.1",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155117",
+   "product": "Mitel MiCollab",
+   "weakness": "",
+   "score": 7.8,
+   "cvss": "3.1",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155111",
+   "product": "Mitel MiCollab",
+   "weakness": "",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-155112",
+   "product": "Mitel MiCollab",
+   "weakness": "Injection de commandes système",
+   "score": 8.8,
+   "cvss": "3.1",
+   "date": "2026-12-18T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-151754",
+   "product": "Barracuda Networks Email Security Gateway (ESG)",
+   "weakness": "Injection de commandes système",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-17T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-154269",
+   "product": "Drupal Core",
+   "weakness": "Autorisation incorrecte",
+   "score": 5.3,
+   "cvss": "3.1",
+   "date": "2026-12-17T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-133146",
+   "product": "Ping Identity PingAM",
+   "weakness": "",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-17T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2022-32793",
+   "product": "Apple Multiple Products",
+   "weakness": "Écriture hors limites",
+   "score": 7.5,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2022-26771",
+   "product": "Apple Multiple Products",
+   "weakness": "Écriture hors limites",
+   "score": 7.8,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2024-3157",
+   "product": "Google Chromium",
+   "weakness": "Écriture hors limites",
+   "score": 9.6,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-120017",
+   "product": "SAP NetWeaver AS ABAP and ABAP Platform",
+   "weakness": "Vérification de signature incorrecte",
+   "score": 10,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2025-29927",
+   "product": "Vercel Next.js",
+   "weakness": "Autorisation incorrecte",
+   "score": 9.1,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-86934",
+   "product": "Claris FileMaker Server",
+   "weakness": "Contournement d'autorisation",
+   "score": 9.1,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-58072",
+   "product": "Veeam Service Provider Console",
+   "weakness": "Traversée de répertoires",
+   "score": 9.9,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-58073",
+   "product": "Veeam Service Provider Console",
+   "weakness": "Contournement d'authentification",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-41225",
+   "product": "F5 BIG-IP",
+   "weakness": "",
+   "score": 9.1,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2025-54249",
+   "product": "Adobe Experience Manager",
+   "weakness": "Requête forgée côté serveur (SSRF)",
+   "score": 6.5,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2025-4576",
+   "product": "Liferay Portal and DXP",
+   "weakness": "Script intersite (XSS)",
+   "score": 6.1,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2025-4123",
+   "product": "Grafana",
+   "weakness": "Script intersite (XSS)",
+   "score": 6.1,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2025-4388",
+   "product": "Liferay Portal and DXP",
+   "weakness": "Script intersite (XSS)",
+   "score": 6.1,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2025-46337",
+   "product": "ADOdb",
+   "weakness": "Injection SQL",
+   "score": 10,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2024-38474",
+   "product": "Apache HTTP Server",
+   "weakness": "",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2024-25608",
+   "product": "Liferay Portal and DXP",
+   "weakness": "",
+   "score": 6.1,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2024-37152",
+   "product": "Argo Project Argo CD",
+   "weakness": "Contournement d'authentification",
+   "score": 7.5,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2023-45648",
+   "product": "Apache Tomcat",
+   "weakness": "Validation des entrées insuffisante",
+   "score": 5.3,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2022-0342",
+   "product": "Zyxel Multiple Firewalls",
+   "weakness": "Contournement d'authentification",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-142383",
+   "product": "Fortinet FortiWeb",
+   "weakness": "Traversée de répertoires",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-131524",
+   "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "weakness": "Débordement de tas",
+   "score": 10,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-145705",
+   "product": "Microsoft Windows",
+   "weakness": "Lecture hors limites",
+   "score": 7.5,
+   "cvss": "3.1",
+   "date": "2026-12-16T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-142119",
+   "product": "ONLYOFFICE Workspace",
+   "weakness": "Désérialisation non sécurisée",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-15T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-123903",
+   "product": "Broadcom VMware vCenter Server",
+   "weakness": "Contournement d'authentification",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-15T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-140097",
+   "product": "Vite",
+   "weakness": "",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-11T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-136858",
+   "product": "JetBrains TeamCity",
+   "weakness": "Contournement d'autorisation",
+   "score": 9.1,
+   "cvss": "3.1",
+   "date": "2026-12-10T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-147577",
+   "product": "Fortinet FortiAnalyzer and FortiManager",
+   "weakness": "Contournement d'authentification",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-10T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-0342",
+   "product": "Palo Alto Networks PAN-OS",
+   "weakness": "Vérification de signature incorrecte",
+   "score": 7.5,
+   "cvss": "3.1",
+   "date": "2026-12-10T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-105519",
+   "product": "Microsoft Windows",
+   "weakness": "",
+   "score": 8.1,
+   "cvss": "3.1",
+   "date": "2026-12-10T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-23871",
+   "product": "Meta Platforms WhatsApp",
+   "weakness": "Requête forgée côté serveur (SSRF)",
+   "score": 3.5,
+   "cvss": "3.1",
+   "date": "2026-12-09T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-52910",
+   "product": "Linux Kernel",
+   "weakness": "Lecture hors limites",
+   "score": 7.8,
+   "cvss": "3.1",
+   "date": "2026-12-09T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-142748",
+   "product": "Microsoft .NET Framework",
+   "weakness": "Injection de code",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-09T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": true
+  },
+  {
+   "id": "CVE-2026-145717",
+   "product": "F5 BIG-IP APM",
+   "weakness": "Injection de code",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-09T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-144435",
+   "product": "F5 AI Guardrails and Red Team",
+   "weakness": "Requête forgée côté serveur (SSRF)",
+   "score": 6.5,
+   "cvss": "3.1",
+   "date": "2026-12-09T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-131530",
+   "product": "Cisco Secure Email Gateway",
+   "weakness": "Injection de code",
+   "score": 6.5,
+   "cvss": "3.1",
+   "date": "2026-12-09T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-145693",
+   "product": "Microsoft Exchange Server",
+   "weakness": "Script intersite (XSS)",
+   "score": 9.3,
+   "cvss": "3.1",
+   "date": "2026-12-07T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-139934",
+   "product": "Microsoft Azure API Management (APIM)",
+   "weakness": "Autorisation incorrecte",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-12-04T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-87887",
+   "product": "Acronis Backup",
+   "weakness": "Autorisation incorrecte",
+   "score": 7.5,
+   "cvss": "3.0",
+   "date": "2026-12-03T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-125160",
+   "product": "TYPO3 CMS",
+   "weakness": "",
+   "score": 5.3,
+   "cvss": "3.1",
+   "date": "2026-11-30T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  },
+  {
+   "id": "CVE-2026-61500",
+   "product": "Rejetto HTTP File Server (HFS)",
+   "weakness": "",
+   "score": 9.8,
+   "cvss": "3.1",
+   "date": "2026-11-30T00:00:00.000Z",
+   "exploited": true,
+   "ransomware": false
+  }
+ ]
+}

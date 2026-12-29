@@ -39,7 +39,8 @@ export function MotionFade({
         delay,
         ease: [0.22, 1, 0.36, 1],
       }}
-      viewport={{ once: true, amount: 0.15 }}
+      // En pixels et non en pourcentage : un bloc très haut n’atteindrait jamais le seuil sur un petit écran.
+      viewport={{ once: true, margin: "0px 0px -40px 0px" }}
     >
       {children}
     </motion.div>
